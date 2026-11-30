@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T16:44:26.093614+00:00",
-  "football_day": "2026-11-29",
+  "generated_at": "2026-11-30T20:50:35.092377+00:00",
+  "football_day": "2026-11-30",
   "status": "FAIL",
   "issues": [
     "SCAN_MISSING",
@@ -10,10 +10,32 @@
     "UNMATCHED_IDENTITY_CANDIDATES",
     "LATEST_SCAN_WARNING"
   ],
-  "scan_missing_count": 2,
+  "scan_missing_count": 3,
   "scan_missing": [
     {
-      "target_time": "2026-11-29T18:00:00+07:00",
+      "target_time": "2026-11-30T18:00:00+07:00",
+      "state": "PARTIAL",
+      "provider": "oddspapi",
+      "observed_at": "2026-11-30T18:01:05.224698+07:00",
+      "lag_minutes": 1.09,
+      "valid_snapshot_count": 25,
+      "canonical_fixture_count": 25,
+      "observation_timing": "ON_TIME",
+      "recovered": false
+    },
+    {
+      "target_time": "2026-11-30T21:00:00+07:00",
+      "state": "PARTIAL",
+      "provider": "oddspapi",
+      "observed_at": "2026-11-30T21:01:13.160047+07:00",
+      "lag_minutes": 1.22,
+      "valid_snapshot_count": 22,
+      "canonical_fixture_count": 22,
+      "observation_timing": "ON_TIME",
+      "recovered": false
+    },
+    {
+      "target_time": "2026-12-01T00:00:00+07:00",
       "state": "MISSED",
       "provider": null,
       "observed_at": null,
@@ -22,20 +44,9 @@
       "canonical_fixture_count": 0,
       "observation_timing": "MISSED",
       "recovered": false
-    },
-    {
-      "target_time": "2026-11-29T21:00:00+07:00",
-      "state": "PARTIAL",
-      "provider": "oddspapi",
-      "observed_at": "2026-11-29T21:01:22.669420+07:00",
-      "lag_minutes": 1.38,
-      "valid_snapshot_count": 63,
-      "canonical_fixture_count": 63,
-      "observation_timing": "ON_TIME",
-      "recovered": false
     }
   ],
-  "ft_delay_count": 91,
+  "ft_delay_count": 86,
   "ft_delay": [
     {
       "fixture_id": "id1000000972302180",
@@ -122,30 +133,16 @@
       "retired_from_active_queue": true
     },
     {
-      "fixture_id": "id1000002067015486",
+      "fixture_id": "id1000002371945434",
       "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Eliteserien",
-      "kickoff": "2026-11-29T13:30:00+00:00",
-      "home": "Fredrikstad FK",
-      "away": "Aalesunds FK",
+      "football_day": "2026-11-30",
+      "league": "Serie A",
+      "kickoff": "2026-11-30T17:30:00+00:00",
+      "home": "US Lecce",
+      "away": "Atalanta BC",
       "status": "MISSING_FT",
-      "country": "Norway",
-      "canonical_competition_id": "NOR-0001",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
-      "fixture_id": "id1000002077062216",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Eliteserien",
-      "kickoff": "2026-11-29T13:30:00+00:00",
-      "home": "Stabaek IF",
-      "away": "Odds BK",
-      "status": "MISSING_FT",
-      "country": "Norway",
-      "canonical_competition_id": "NOR-0001",
+      "country": "Italy",
+      "canonical_competition_id": "ITA-0001",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false
     },
@@ -162,6 +159,20 @@
       "canonical_competition_id": "FRA-0001",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": true
+    },
+    {
+      "fixture_id": "id1000003472036326",
+      "provider": "oddspapi",
+      "football_day": "2026-11-29",
+      "league": "Ligue 1",
+      "kickoff": "2026-11-29T16:15:00+00:00",
+      "home": "Toulouse FC",
+      "away": "Stade Rennais FC",
+      "status": "MISSING_FT",
+      "country": "France",
+      "canonical_competition_id": "FRA-0001",
+      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
+      "retired_from_active_queue": false
     },
     {
       "fixture_id": "id1000003572513310",
@@ -206,6 +217,20 @@
       "retired_from_active_queue": true
     },
     {
+      "fixture_id": "id1000003672201734",
+      "provider": "oddspapi",
+      "football_day": "2026-11-29",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-11-29T15:00:00+00:00",
+      "home": "Heart of Midlothian FC",
+      "away": "Celtic Glasgow",
+      "status": "MISSING_FT",
+      "country": "Scotland",
+      "canonical_competition_id": "SCO-0001",
+      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
+      "retired_from_active_queue": false
+    },
+    {
       "fixture_id": "id1000003872366408",
       "provider": "oddspapi",
       "football_day": "2026-10-23",
@@ -218,34 +243,6 @@
       "canonical_competition_id": "BEL-0001",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": true
-    },
-    {
-      "fixture_id": "id1000003872366484",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Belgian Pro League",
-      "kickoff": "2026-11-29T12:30:00+00:00",
-      "home": "St. Truidense VV",
-      "away": "KRC Genk",
-      "status": "MISSING_FT",
-      "country": "Belgium",
-      "canonical_competition_id": "BEL-0001",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
-      "fixture_id": "id1000003971925108",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Danish Superliga",
-      "kickoff": "2026-11-29T13:00:00+00:00",
-      "home": "Lyngby BK",
-      "away": "Viborg FF",
-      "status": "MISSING_FT",
-      "country": "Denmark",
-      "canonical_competition_id": "DNK-0001",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
     },
     {
       "fixture_id": "id1000004174299700",
@@ -304,20 +301,6 @@
       "retired_from_active_queue": true
     },
     {
-      "fixture_id": "id1000004572345596",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Austrian Bundesliga",
-      "kickoff": "2026-11-29T13:30:00+00:00",
-      "home": "SV Ried",
-      "away": "TSV Hartberg",
-      "status": "MISSING_FT",
-      "country": "Austria",
-      "canonical_competition_id": "AUT-0001",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
       "fixture_id": "id1000004772044380",
       "provider": "oddspapi",
       "football_day": "2026-10-24",
@@ -346,16 +329,16 @@
       "retired_from_active_queue": true
     },
     {
-      "fixture_id": "id1000004772044420",
+      "fixture_id": "id1000005272723348",
       "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Danish 1st Division",
-      "kickoff": "2026-11-29T13:00:00+00:00",
-      "home": "Hobro IK",
-      "away": "FC Fredericia",
+      "football_day": "2026-11-30",
+      "league": "Super Lig",
+      "kickoff": "2026-11-30T16:00:00+00:00",
+      "home": "Goztepe Izmir",
+      "away": "Trabzonspor",
       "status": "MISSING_FT",
-      "country": "Denmark",
-      "canonical_competition_id": "DNK-0002",
+      "country": "Turkey",
+      "canonical_competition_id": "TUR-0001",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false
     },
@@ -402,20 +385,6 @@
       "retired_from_active_queue": false
     },
     {
-      "fixture_id": "id1000009872735932",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "TFF 1 Lig",
-      "kickoff": "2026-11-29T13:00:00+00:00",
-      "home": "Antalyaspor",
-      "away": "Fatih Karagumruk Istanbul",
-      "status": "MISSING_FT",
-      "country": "Turkey",
-      "canonical_competition_id": "TUR-0002",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
       "fixture_id": "id1000013172044806",
       "provider": "oddspapi",
       "football_day": "2026-11-08",
@@ -437,11 +406,11 @@
       "kickoff": "2026-11-27T19:00:00+00:00",
       "home": "FC Dordrecht",
       "away": "Vitesse Arnhem",
-      "status": "MISSING_FT",
+      "status": "RETIRED_UNRESOLVED",
       "country": "Netherlands",
       "canonical_competition_id": "NLD-0002",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
+      "retired_from_active_queue": true
     },
     {
       "fixture_id": "id1000013172044854",
@@ -451,11 +420,11 @@
       "kickoff": "2026-11-27T19:00:00+00:00",
       "home": "Jong AZ Alkmaar",
       "away": "TOP Oss",
-      "status": "MISSING_FT",
+      "status": "RETIRED_UNRESOLVED",
       "country": "Netherlands",
       "canonical_competition_id": "NLD-0002",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
+      "retired_from_active_queue": true
     },
     {
       "fixture_id": "id1000013172044856",
@@ -465,11 +434,11 @@
       "kickoff": "2026-11-27T19:00:00+00:00",
       "home": "Jong FC Utrecht",
       "away": "Almere City FC",
-      "status": "MISSING_FT",
+      "status": "RETIRED_UNRESOLVED",
       "country": "Netherlands",
       "canonical_competition_id": "NLD-0002",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
+      "retired_from_active_queue": true
     },
     {
       "fixture_id": "id1000013172044862",
@@ -479,23 +448,23 @@
       "kickoff": "2026-11-27T19:00:00+00:00",
       "home": "VVV Venlo",
       "away": "RKC Waalwijk",
-      "status": "MISSING_FT",
+      "status": "RETIRED_UNRESOLVED",
       "country": "Netherlands",
       "canonical_competition_id": "NLD-0002",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
+      "retired_from_active_queue": true
     },
     {
-      "fixture_id": "id1000015272388122",
+      "fixture_id": "id1000017173160494",
       "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Liga I",
-      "kickoff": "2026-11-29T13:00:00+00:00",
-      "home": "ASC Otelul Galati",
-      "away": "FC Uta Arad",
+      "football_day": "2026-11-30",
+      "league": "Cypriot First Division",
+      "kickoff": "2026-11-30T17:00:00+00:00",
+      "home": "Nea Salamina Famagusta",
+      "away": "AC Omonia Nicosia",
       "status": "MISSING_FT",
-      "country": "Romania",
-      "canonical_competition_id": "ROU-0001",
+      "country": "Cyprus",
+      "canonical_competition_id": "CYP-0001",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false
     },
@@ -570,62 +539,6 @@
       "retired_from_active_queue": true
     },
     {
-      "fixture_id": "id1000018674172570",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Super League Greece 2",
-      "kickoff": "2026-11-29T13:00:00+00:00",
-      "home": "Panionios Athens",
-      "away": "Nestos Chrysoupoli FC",
-      "status": "MISSING_FT",
-      "country": "Greece",
-      "canonical_competition_id": "GRC-0002",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
-      "fixture_id": "id1000018674172574",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Super League Greece 2",
-      "kickoff": "2026-11-29T13:00:00+00:00",
-      "home": "Apollon Kalamarias",
-      "away": "Panthrakikos FC Komotini",
-      "status": "MISSING_FT",
-      "country": "Greece",
-      "canonical_competition_id": "GRC-0002",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
-      "fixture_id": "id1000018674172578",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Super League Greece 2",
-      "kickoff": "2026-11-29T12:45:00+00:00",
-      "home": "Anagennisi Karditsas 1904",
-      "away": "Olympiacos Piraeus B",
-      "status": "MISSING_FT",
-      "country": "Greece",
-      "canonical_competition_id": "GRC-0002",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
-      "fixture_id": "id1000018772302706",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Nemzeti Bajnoksag I",
-      "kickoff": "2026-11-29T13:15:00+00:00",
-      "home": "Ferencvarosi Budapest",
-      "away": "Zalaegerszeg TE",
-      "status": "MISSING_FT",
-      "country": "Hungary",
-      "canonical_competition_id": "HUN-0001",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
       "fixture_id": "id1000019773321828",
       "provider": "oddspapi",
       "football_day": "2026-10-24",
@@ -689,11 +602,11 @@
       "kickoff": "2026-11-27T17:00:00+00:00",
       "home": "FK Usti nad Labem",
       "away": "SK Hanacka Slavia Kromeriz",
-      "status": "MISSING_FT",
+      "status": "RETIRED_UNRESOLVED",
       "country": "Czechia",
       "canonical_competition_id": "CZE-0002",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
+      "retired_from_active_queue": true
     },
     {
       "fixture_id": "id1000020672202700",
@@ -740,12 +653,12 @@
     {
       "fixture_id": "id1000021072083156",
       "provider": "oddspapi",
-      "football_day": "2026-11-28",
+      "football_day": "2026-11-30",
       "league": "Serbian SuperLiga",
-      "kickoff": "2026-11-28T13:00:00+00:00",
+      "kickoff": "2026-11-30T13:00:00+00:00",
       "home": "FK Zemun",
       "away": "FK Radnicki 1923 Kragujevac",
-      "status": "MISSING_FT",
+      "status": "IDENTITY_CONFLICT",
       "country": "Serbia",
       "canonical_competition_id": "SRB-0001",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
@@ -948,6 +861,20 @@
       "retired_from_active_queue": true
     },
     {
+      "fixture_id": "id1000021872409818",
+      "provider": "oddspapi",
+      "football_day": "2026-11-30",
+      "league": "Ukrainian Premier League",
+      "kickoff": "2026-11-30T16:00:00+00:00",
+      "home": "FC Shakhtar Donetsk",
+      "away": "FSC Bukovyna Chernivtsi",
+      "status": "MISSING_FT",
+      "country": "Ukraine",
+      "canonical_competition_id": "UKR-0001",
+      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
+      "retired_from_active_queue": false
+    },
+    {
       "fixture_id": "id1000023872531008",
       "provider": "oddspapi",
       "football_day": "2026-11-08",
@@ -958,6 +885,20 @@
       "status": "IDENTITY_CONFLICT",
       "country": "Portugal",
       "canonical_competition_id": "PRT-0001",
+      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
+      "retired_from_active_queue": false
+    },
+    {
+      "fixture_id": "id1000024771998292",
+      "provider": "oddspapi",
+      "football_day": "2026-11-29",
+      "league": "Bulgarian First League",
+      "kickoff": "2026-11-29T14:00:00+00:00",
+      "home": "FK Septemvri Sofia",
+      "away": "PFC Levski Sofia",
+      "status": "MISSING_FT",
+      "country": "Bulgaria",
+      "canonical_competition_id": "BGR-0001",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false
     },
@@ -1046,6 +987,20 @@
       "retired_from_active_queue": false
     },
     {
+      "fixture_id": "id1000067175881480",
+      "provider": "oddspapi",
+      "football_day": "2026-11-30",
+      "league": "Armenian Premier League",
+      "kickoff": "2026-11-30T15:00:00+00:00",
+      "home": "Gandzasar Kapan FC",
+      "away": "FC Alashkert Yerevan",
+      "status": "MISSING_FT",
+      "country": "Armenia",
+      "canonical_competition_id": "ARM-0001",
+      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
+      "retired_from_active_queue": false
+    },
+    {
       "fixture_id": "id1000067974173038",
       "provider": "oddspapi",
       "football_day": "2026-11-04",
@@ -1067,37 +1022,23 @@
       "kickoff": "2026-11-26T17:45:00+00:00",
       "home": "Union Saint-Gilloise",
       "away": "KKS Lech Poznan",
-      "status": "MISSING_FT",
+      "status": "RETIRED_UNRESOLVED",
       "country": "International",
       "canonical_competition_id": "INT-0002",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
+      "retired_from_active_queue": true
     },
     {
-      "fixture_id": "id1000068573866652",
+      "fixture_id": "id1000069072963878",
       "provider": "oddspapi",
       "football_day": "2026-11-29",
-      "league": "Moldovan Super Liga",
-      "kickoff": "2026-11-29T13:00:00+00:00",
-      "home": "Petrocub Hincesti",
-      "away": "FC Politehnica Chisinau",
+      "league": "Luxembourg National Division",
+      "kickoff": "2026-11-29T15:00:00+00:00",
+      "home": "Atert Bissen",
+      "away": "FC Differdange 03",
       "status": "MISSING_FT",
-      "country": "Moldova",
-      "canonical_competition_id": "MDA-0001",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
-      "fixture_id": "id1000069172550128",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Ukrainian First League",
-      "kickoff": "2026-11-29T12:00:00+00:00",
-      "home": "FC Niva Ternopil",
-      "away": "FC Ucsa Tarasivka",
-      "status": "MISSING_FT",
-      "country": "Ukraine",
-      "canonical_competition_id": "UKR-0002",
+      "country": "Luxembourg",
+      "canonical_competition_id": "LUX-0001",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false
     },
@@ -1158,20 +1099,6 @@
       "retired_from_active_queue": true
     },
     {
-      "fixture_id": "id1000072172121050",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Serbian First League",
-      "kickoff": "2026-11-29T12:00:00+00:00",
-      "home": "FK Bor 1919",
-      "away": "FK Loznica",
-      "status": "MISSING_FT",
-      "country": "Serbia",
-      "canonical_competition_id": "SRB-0002",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
       "fixture_id": "id1000072172121052",
       "provider": "oddspapi",
       "football_day": "2026-11-28",
@@ -1200,16 +1127,44 @@
       "retired_from_active_queue": false
     },
     {
-      "fixture_id": "id1000072473070244",
+      "fixture_id": "id1000072775661184",
       "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Prva NL",
-      "kickoff": "2026-11-29T12:30:00+00:00",
-      "home": "NK Croatia Zmijavci",
-      "away": "NK Jadran LP",
+      "football_day": "2026-11-30",
+      "league": "Liga Leumit",
+      "kickoff": "2026-11-30T17:00:00+00:00",
+      "home": "Hapoel Afula FC",
+      "away": "Bnei Yehuda Tel Aviv FC",
       "status": "MISSING_FT",
-      "country": "Croatia",
-      "canonical_competition_id": "HRV-0002",
+      "country": "Israel",
+      "canonical_competition_id": "ISR-0002",
+      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
+      "retired_from_active_queue": false
+    },
+    {
+      "fixture_id": "id1000072775661186",
+      "provider": "oddspapi",
+      "football_day": "2026-11-30",
+      "league": "Liga Leumit",
+      "kickoff": "2026-11-30T17:00:00+00:00",
+      "home": "Hapoel Ra`anana FC",
+      "away": "MS Ashdod",
+      "status": "MISSING_FT",
+      "country": "Israel",
+      "canonical_competition_id": "ISR-0002",
+      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
+      "retired_from_active_queue": false
+    },
+    {
+      "fixture_id": "id1000072775661188",
+      "provider": "oddspapi",
+      "football_day": "2026-11-30",
+      "league": "Liga Leumit",
+      "kickoff": "2026-11-30T17:00:00+00:00",
+      "home": "Hapoel Rishon Lezion FC",
+      "away": "Ironi Modiin",
+      "status": "MISSING_FT",
+      "country": "Israel",
+      "canonical_competition_id": "ISR-0002",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false
     },
@@ -1270,20 +1225,6 @@
       "retired_from_active_queue": false
     },
     {
-      "fixture_id": "id1000133972501250",
-      "provider": "oddspapi",
-      "football_day": "2026-11-29",
-      "league": "Nemzeti Bajnoksag II",
-      "kickoff": "2026-11-29T12:00:00+00:00",
-      "home": "Karcag SE",
-      "away": "FC Nagykanizsai",
-      "status": "MISSING_FT",
-      "country": "Hungary",
-      "canonical_competition_id": "HUN-0002",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
-    },
-    {
       "fixture_id": "id1003448074173344",
       "provider": "oddspapi",
       "football_day": "2026-11-26",
@@ -1291,11 +1232,11 @@
       "kickoff": "2026-11-26T20:00:00+00:00",
       "home": "SC Braga",
       "away": "Kuopion Palloseura",
-      "status": "MISSING_FT",
+      "status": "RETIRED_UNRESOLVED",
       "country": "International",
       "canonical_competition_id": "INT-0004",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false
+      "retired_from_active_queue": true
     },
     {
       "fixture_id": "pinnwire:1637096650",
@@ -1313,7 +1254,7 @@
     }
   ],
   "verified_non_ft_lifecycle_count": 1,
-  "unmatched_count": 6,
+  "unmatched_count": 7,
   "unmatched": [
     {
       "fixture_id": "id1000005472477468",
@@ -1369,6 +1310,25 @@
           "away": "Club Deportivo Eldense",
           "kickoff": "2026-11-09T19:30:00+00:00",
           "league": "LaLiga 2"
+        }
+      ]
+    },
+    {
+      "fixture_id": "id1000021072083156",
+      "reason": "INCONSISTENT_IDENTITY",
+      "classification": "INSUFFICIENT_EVIDENCE",
+      "identities": [
+        {
+          "home": "FK Zemun",
+          "away": "FK Radnicki 1923 Kragujevac",
+          "kickoff": "2026-11-28T13:00:00+00:00",
+          "league": "Serbian SuperLiga"
+        },
+        {
+          "home": "FK Zemun",
+          "away": "FK Radnicki 1923 Kragujevac",
+          "kickoff": "2026-11-30T13:00:00+00:00",
+          "league": "Serbian SuperLiga"
         }
       ]
     },
@@ -1436,18 +1396,40 @@
   "history_report_count": 30,
   "canonical_slots": [
     {
-      "target_time": "2026-11-29T15:00:00+07:00",
+      "target_time": "2026-11-30T15:00:00+07:00",
       "state": "OBSERVED",
       "provider": "oddspapi",
-      "observed_at": "2026-11-29T15:01:17.446784+07:00",
-      "lag_minutes": 1.29,
-      "valid_snapshot_count": 131,
-      "canonical_fixture_count": 131,
+      "observed_at": "2026-11-30T15:01:00.473523+07:00",
+      "lag_minutes": 1.01,
+      "valid_snapshot_count": 29,
+      "canonical_fixture_count": 29,
       "observation_timing": "ON_TIME",
       "recovered": false
     },
     {
-      "target_time": "2026-11-29T18:00:00+07:00",
+      "target_time": "2026-11-30T18:00:00+07:00",
+      "state": "PARTIAL",
+      "provider": "oddspapi",
+      "observed_at": "2026-11-30T18:01:05.224698+07:00",
+      "lag_minutes": 1.09,
+      "valid_snapshot_count": 25,
+      "canonical_fixture_count": 25,
+      "observation_timing": "ON_TIME",
+      "recovered": false
+    },
+    {
+      "target_time": "2026-11-30T21:00:00+07:00",
+      "state": "PARTIAL",
+      "provider": "oddspapi",
+      "observed_at": "2026-11-30T21:01:13.160047+07:00",
+      "lag_minutes": 1.22,
+      "valid_snapshot_count": 22,
+      "canonical_fixture_count": 22,
+      "observation_timing": "ON_TIME",
+      "recovered": false
+    },
+    {
+      "target_time": "2026-12-01T00:00:00+07:00",
       "state": "MISSED",
       "provider": null,
       "observed_at": null,
@@ -1456,40 +1438,18 @@
       "canonical_fixture_count": 0,
       "observation_timing": "MISSED",
       "recovered": false
-    },
-    {
-      "target_time": "2026-11-29T21:00:00+07:00",
-      "state": "PARTIAL",
-      "provider": "oddspapi",
-      "observed_at": "2026-11-29T21:01:22.669420+07:00",
-      "lag_minutes": 1.38,
-      "valid_snapshot_count": 63,
-      "canonical_fixture_count": 63,
-      "observation_timing": "ON_TIME",
-      "recovered": false
-    },
-    {
-      "target_time": "2026-11-30T00:00:00+07:00",
-      "state": "UPCOMING",
-      "provider": null,
-      "observed_at": null,
-      "lag_minutes": null,
-      "valid_snapshot_count": 0,
-      "canonical_fixture_count": 0,
-      "observation_timing": "UPCOMING",
-      "recovered": false
     }
   ],
   "api_requests_used": 0,
   "raw_deleted": 0,
   "approved_unresolved_fixtures_retained": true,
   "next_slot_readiness": {
-    "target_at": "2026-11-30T00:00:00+07:00",
-    "football_day": "2026-11-29",
+    "target_at": "2026-12-01T15:00:00+07:00",
+    "football_day": "2026-12-01",
     "status": "UNVERIFIED_OR_CAPACITY_BLOCKED",
     "fixture_set_size": null,
     "remaining_prematch_at_target": 0,
-    "prematch_forecast_at": "2026-11-30T00:03:00+07:00",
+    "prematch_forecast_at": "2026-12-01T15:03:00+07:00",
     "unconfirmed_grants": [],
     "blocked_reasons": [
       "FIXED_COHORT_UNAVAILABLE"
@@ -1497,29 +1457,33 @@
     "pending_fixture_ids": [],
     "required_market_requests": 0,
     "allocated_tournament_ids": [],
-    "quota_utc_day": "2026-11-29",
+    "quota_utc_day": "2026-12-01",
     "research_usage": {
-      "day": 60,
-      "month": 2380
+      "day": 80,
+      "month": 2480
     },
-    "account_remaining_estimate": 68,
-    "account_observed_before": "2026-11-29T14:00:54.011123+00:00",
+    "account_remaining_estimate": 35,
+    "account_observed_before": "2026-11-30T17:01:03.343172+00:00",
     "account_estimate_limitation": "OTHER_ACCOUNT_CONSUMERS_AFTER_OBSERVATION_NOT_MEASURED; RECHECK_UNMETERED_ACCOUNT_AT_COLLECTION",
     "fixture_set_policy": null,
     "schedule_response_id": null,
     "budget": {
       "request_budget_policy": "RESEARCH_6_PER_UTC_DAY_180_PER_UTC_MONTH",
-      "research_requests_used_today": 60,
-      "research_requests_used_month": 2380,
+      "research_requests_used_today": 0,
+      "research_requests_used_month": 0,
       "research_daily_limit": 6,
       "research_monthly_limit": 180,
-      "research_run_limit": 2,
-      "quota_utc_day": "2026-11-29",
+      "research_run_limit": 1,
+      "quota_utc_day": "2026-12-01",
       "canonical_slots_in_football_day": 4,
-      "future_utc_slots": [],
-      "future_utc_requests_reserved": 0,
+      "future_utc_slots": [
+        "2026-12-01T11:00:00+00:00",
+        "2026-12-01T14:00:00+00:00",
+        "2026-12-01T17:00:00+00:00"
+      ],
+      "future_utc_requests_reserved": 3,
       "current_canonical_requests_reserved": 0,
-      "future_month_requests_reserved": 5,
+      "future_month_requests_reserved": 150,
       "canonical_request_reservation": "UTC_FUTURE_SLOTS_PLUS_DISCOVERY; MANUAL_AND_RECOVERY_YIELD; FAILED_ATTEMPTS_COUNT",
       "budget_scope": "ODDSPAPI_RESEARCH_COLLECTOR_ONLY",
       "coverage_mode": "MASTER_SCHEDULE_PRIORITIZED",
