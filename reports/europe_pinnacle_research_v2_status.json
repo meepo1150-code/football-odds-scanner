@@ -1,28 +1,28 @@
 {
   "schema_version": "2.9",
-  "generated_at": "2026-12-05T17:01:09.627057+00:00",
+  "generated_at": "2026-12-06T08:01:19.403853+00:00",
   "classification": "PINNACLE_RESEARCH_V2",
   "bookmaker": "pinnacle",
-  "football_day": "2026-12-05",
+  "football_day": "2026-12-06",
   "football_day_timezone": "Asia/Bangkok",
-  "football_day_window_start": "2026-12-05T05:00:00+00:00",
-  "football_day_window_end": "2026-12-05T23:00:00+00:00",
-  "scheduled_target_at": "2026-12-06T00:00:51+07:00",
-  "actual_observed_at": "2026-12-06T00:01:09.601791+07:00",
-  "schedule_lag_minutes": 0.31,
+  "football_day_window_start": "2026-12-06T05:00:00+00:00",
+  "football_day_window_end": "2026-12-06T23:00:00+00:00",
+  "scheduled_target_at": "2026-12-06T15:00:45+07:00",
+  "actual_observed_at": "2026-12-06T15:01:19.368993+07:00",
+  "schedule_lag_minutes": 0.57,
   "recovery_window_minutes": 150,
   "observation_timing": "ON_TIME",
   "force_run": true,
-  "force_target_at": "2026-12-05T17:00:51Z",
+  "force_target_at": "2026-12-06T08:00:45Z",
   "research_only": true,
   "production_promotion_allowed": false,
   "core_quota_reserve": 3,
   "manual_supplementary_scan": true,
   "master_competitions_considered": 92,
-  "schedule_response_complete": false,
-  "scheduled_approved_fixtures": 211,
-  "scheduled_approved_competitions": 58,
-  "remaining_prematch_competitions": 22,
+  "schedule_response_complete": true,
+  "scheduled_approved_fixtures": 163,
+  "scheduled_approved_competitions": 54,
+  "remaining_prematch_competitions": 54,
   "schedule_scope_rejections": {},
   "competition_coverage": [
     {
@@ -30,38 +30,58 @@
       "tournament_id": 1135,
       "tournament_name": "Bulgarian Second League",
       "country": "Bulgaria",
-      "scheduled_fixtures": 5,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 2,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000113572466680",
-        "id1000113572466684",
-        "id1000113572466690",
-        "id1000113572466692",
-        "id1000113572466694"
+        "id1000113572466686",
+        "id1000113572466688"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 5,
+      "remaining_prematch_fixture_ids": [
+        "id1000113572466686",
+        "id1000113572466688"
+      ],
+      "next_kickoff": "2026-12-06T12:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 2,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-10-13T14:29:54.724329+00:00"
+      "last_market_request_at": "2026-12-06T08:01:16.752581+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 2,
+      "market_reason_counts": {
+        "OK": 2
+      }
     },
     {
       "canonical_competition_id": "NLD-0002",
       "tournament_id": 131,
       "tournament_name": "Eerste Divisie",
       "country": "Netherlands",
-      "scheduled_fixtures": 0,
-      "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
-      "fixtures_captured_today": 0,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 4,
+      "scheduled_fixture_ids": [
+        "id1000013172044870",
+        "id1000013172044874",
+        "id1000013172044884",
+        "id1000013172044886"
+      ],
+      "remaining_prematch_fixture_ids": [
+        "id1000013172044870",
+        "id1000013172044874",
+        "id1000013172044884",
+        "id1000013172044886"
+      ],
+      "next_kickoff": "2026-12-06T13:30:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 4,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:00:59.008157+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
+      "market_reason_counts": {
+        "OK": 4
+      }
     },
     {
       "canonical_competition_id": "HUN-0002",
@@ -73,7 +93,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -84,59 +104,20 @@
       "tournament_id": 135,
       "tournament_name": "Austrian 2 Liga",
       "country": "Austria",
-      "scheduled_fixtures": 5,
-      "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [
-        "id1000013572440798",
-        "id1000013572440802",
-        "id1000013572440808",
-        "id1000013572440810",
-        "id1000013572440812"
-      ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 4,
-      "scheduled_fixtures_without_snapshot": 1,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-10-16T08:18:22.077251+00:00"
-    },
-    {
-      "canonical_competition_id": "KOS-0001",
-      "tournament_id": 14189,
-      "tournament_name": "Football Superleague of Kosovo",
-      "country": "Kosovo",
-      "scheduled_fixtures": 0,
-      "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
-      "fixtures_captured_today": 0,
-      "scheduled_fixtures_without_snapshot": 0,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-10-14T11:37:42.338548+00:00"
-    },
-    {
-      "canonical_competition_id": "ROU-0001",
-      "tournament_id": 152,
-      "tournament_name": "Liga I",
-      "country": "Romania",
-      "scheduled_fixtures": 2,
+      "scheduled_fixtures": 1,
       "remaining_prematch_fixtures": 1,
       "scheduled_fixture_ids": [
-        "id1000015272388134",
-        "id1000015272388142"
+        "id1000013572440806"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000015272388134"
+        "id1000013572440806"
       ],
-      "next_kickoff": "2026-12-05T18:00:00+00:00",
+      "next_kickoff": "2026-12-06T09:30:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 2,
+      "fixtures_captured_today": 1,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:01.305866+00:00",
+      "last_market_request_at": "2026-12-06T08:01:19.368993+00:00",
       "odds_fixture_rows": 1,
       "strict_snapshots": 1,
       "market_reason_counts": {
@@ -144,23 +125,87 @@
       }
     },
     {
+      "canonical_competition_id": "KOS-0001",
+      "tournament_id": 14189,
+      "tournament_name": "Football Superleague of Kosovo",
+      "country": "Kosovo",
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 3,
+      "scheduled_fixture_ids": [
+        "id1001418977403330",
+        "id1001418977403332",
+        "id1001418977403334"
+      ],
+      "remaining_prematch_fixture_ids": [
+        "id1001418977403330",
+        "id1001418977403332",
+        "id1001418977403334"
+      ],
+      "next_kickoff": "2026-12-06T12:00:00+00:00",
+      "reason": "NO_MARKET",
+      "fixtures_captured_today": 0,
+      "scheduled_fixtures_without_snapshot": 3,
+      "uncaptured_remaining_prematch_fixtures": 3,
+      "last_market_request_at": "2026-12-06T08:01:09.487128+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 0,
+      "market_reason_counts": {
+        "AMBIGUOUS_OR_MISSING_1X2": 3
+      }
+    },
+    {
+      "canonical_competition_id": "ROU-0001",
+      "tournament_id": 152,
+      "tournament_name": "Liga I",
+      "country": "Romania",
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 3,
+      "scheduled_fixture_ids": [
+        "id1000015272388132",
+        "id1000015272388136",
+        "id1000015272388140"
+      ],
+      "remaining_prematch_fixture_ids": [
+        "id1000015272388132",
+        "id1000015272388136",
+        "id1000015272388140"
+      ],
+      "next_kickoff": "2026-12-06T12:30:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 3,
+      "scheduled_fixtures_without_snapshot": 0,
+      "uncaptured_remaining_prematch_fixtures": 0,
+      "last_market_request_at": "2026-12-06T08:01:04.345759+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
+      "market_reason_counts": {
+        "OK": 3
+      }
+    },
+    {
       "canonical_competition_id": "MNE-0001",
       "tournament_id": 154,
       "tournament_name": "Montenegrin First League",
       "country": "Montenegro",
-      "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 1,
+      "remaining_prematch_fixtures": 1,
       "scheduled_fixture_ids": [
-        "id1000015472304382",
-        "id1000015472304384"
+        "id1000015472304380"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
+      "remaining_prematch_fixture_ids": [
+        "id1000015472304380"
+      ],
+      "next_kickoff": "2026-12-06T13:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 1,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:16.752581+00:00",
+      "odds_fixture_rows": 1,
+      "strict_snapshots": 1,
+      "market_reason_counts": {
+        "OK": 1
+      }
     },
     {
       "canonical_competition_id": "GIB-0001",
@@ -168,20 +213,21 @@
       "tournament_name": "Gibraltar Football League",
       "country": "Gibraltar",
       "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 1,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000154273545048",
-        "id1000154273545050"
+        "id1000154273545052",
+        "id1000154273545054"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000154273545050"
+        "id1000154273545052",
+        "id1000154273545054"
       ],
-      "next_kickoff": "2026-12-05T18:30:00+00:00",
+      "next_kickoff": "2026-12-06T15:30:00+00:00",
       "reason": "NO_MARKET_RESPONSE",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 2,
-      "uncaptured_remaining_prematch_fixtures": 1,
-      "last_market_request_at": "2026-12-05T17:00:58.418005+00:00",
+      "uncaptured_remaining_prematch_fixtures": 2,
+      "last_market_request_at": "2026-12-06T08:01:14.514965+00:00",
       "odds_fixture_rows": 0,
       "strict_snapshots": 0,
       "market_reason_counts": {}
@@ -191,32 +237,28 @@
       "tournament_id": 17,
       "tournament_name": "Premier League",
       "country": "England",
-      "scheduled_fixtures": 7,
-      "remaining_prematch_fixtures": 2,
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000001772221456",
-        "id1000001772221458",
-        "id1000001772221460",
-        "id1000001772221462",
-        "id1000001772221466",
-        "id1000001772221468",
-        "id1000001772221472"
+        "id1000001772221464",
+        "id1000001772221470",
+        "id1000001772221474"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000001772221460",
-        "id1000001772221472"
+        "id1000001772221464",
+        "id1000001772221470",
+        "id1000001772221474"
       ],
-      "next_kickoff": "2026-12-05T17:30:00+00:00",
+      "next_kickoff": "2026-12-06T14:00:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 4,
-      "scheduled_fixtures_without_snapshot": 3,
-      "uncaptured_remaining_prematch_fixtures": 1,
-      "last_market_request_at": "2026-12-05T17:00:58.418005+00:00",
-      "odds_fixture_rows": 2,
-      "strict_snapshots": 1,
+      "fixtures_captured_today": 3,
+      "scheduled_fixtures_without_snapshot": 0,
+      "uncaptured_remaining_prematch_fixtures": 0,
+      "last_market_request_at": "2026-12-06T08:01:06.972146+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
       "market_reason_counts": {
-        "AMBIGUOUS_OR_MISSING_MAIN_OU": 1,
-        "OK": 1
+        "OK": 3
       }
     },
     {
@@ -225,57 +267,82 @@
       "tournament_name": "HNL",
       "country": "Croatia",
       "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000017071913152",
-        "id1000017071913160"
+        "id1000017071913154",
+        "id1000017071913156"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
+      "remaining_prematch_fixture_ids": [
+        "id1000017071913154",
+        "id1000017071913156"
+      ],
+      "next_kickoff": "2026-12-06T14:00:00+00:00",
+      "reason": "OBSERVED",
       "fixtures_captured_today": 2,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:12.108090+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 2,
+      "market_reason_counts": {
+        "OK": 2
+      }
     },
     {
       "canonical_competition_id": "CYP-0001",
       "tournament_id": 171,
       "tournament_name": "Cypriot First Division",
       "country": "Cyprus",
-      "scheduled_fixtures": 1,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 2,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000017173160518"
+        "id1000017173160514",
+        "id1000017173160522"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 1,
+      "remaining_prematch_fixture_ids": [
+        "id1000017173160514",
+        "id1000017173160522"
+      ],
+      "next_kickoff": "2026-12-06T14:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 2,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:12.108090+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 2,
+      "market_reason_counts": {
+        "OK": 2
+      }
     },
     {
       "canonical_competition_id": "CZE-0001",
       "tournament_id": 172,
       "tournament_name": "Czech First League",
       "country": "Czechia",
-      "scheduled_fixtures": 4,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000017272796146",
-        "id1000017272796148",
-        "id1000017272796150",
-        "id1000017272796160"
+        "id1000017272796154",
+        "id1000017272796156",
+        "id1000017272796158"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 4,
+      "remaining_prematch_fixture_ids": [
+        "id1000017272796154",
+        "id1000017272796156",
+        "id1000017272796158"
+      ],
+      "next_kickoff": "2026-12-06T12:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 3,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-10-14T11:37:42.338548+00:00"
+      "last_market_request_at": "2026-12-06T08:01:09.487128+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
+      "market_reason_counts": {
+        "OK": 3
+      }
     },
     {
       "canonical_competition_id": "EST-0001",
@@ -287,7 +354,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -298,48 +365,20 @@
       "tournament_id": 18,
       "tournament_name": "Championship",
       "country": "England",
-      "scheduled_fixtures": 10,
-      "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [
-        "id1000001872340104",
-        "id1000001872340106",
-        "id1000001872340110",
-        "id1000001872340112",
-        "id1000001872340114",
-        "id1000001872340116",
-        "id1000001872340118",
-        "id1000001872340122",
-        "id1000001872340124",
-        "id1000001872340126"
-      ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 10,
-      "scheduled_fixtures_without_snapshot": 0,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-10-14T17:03:58.899862+00:00"
-    },
-    {
-      "canonical_competition_id": "FRA-0002",
-      "tournament_id": 182,
-      "tournament_name": "Ligue 2",
-      "country": "France",
-      "scheduled_fixtures": 2,
+      "scheduled_fixtures": 1,
       "remaining_prematch_fixtures": 1,
       "scheduled_fixture_ids": [
-        "id1000018272037478",
-        "id1000018272037486"
+        "id1000001872340108"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000018272037486"
+        "id1000001872340108"
       ],
-      "next_kickoff": "2026-12-05T19:45:00+00:00",
+      "next_kickoff": "2026-12-06T12:00:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 2,
+      "fixtures_captured_today": 1,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:09.601791+00:00",
+      "last_market_request_at": "2026-12-06T08:01:19.368993+00:00",
       "odds_fixture_rows": 1,
       "strict_snapshots": 1,
       "market_reason_counts": {
@@ -347,42 +386,84 @@
       }
     },
     {
+      "canonical_competition_id": "FRA-0002",
+      "tournament_id": 182,
+      "tournament_name": "Ligue 2",
+      "country": "France",
+      "scheduled_fixtures": 0,
+      "remaining_prematch_fixtures": 0,
+      "scheduled_fixture_ids": [],
+      "remaining_prematch_fixture_ids": [],
+      "next_kickoff": null,
+      "reason": "NO_MATCHES",
+      "fixtures_captured_today": 0,
+      "scheduled_fixtures_without_snapshot": 0,
+      "uncaptured_remaining_prematch_fixtures": 0,
+      "last_market_request_at": "2026-10-16T08:18:22.077251+00:00"
+    },
+    {
       "canonical_competition_id": "GRC-0001",
       "tournament_id": 185,
       "tournament_name": "Super League Greece",
       "country": "Greece",
-      "scheduled_fixtures": 1,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 5,
+      "remaining_prematch_fixtures": 5,
       "scheduled_fixture_ids": [
-        "id1000018572936168"
+        "id1000018572936162",
+        "id1000018572936164",
+        "id1000018572936166",
+        "id1000018572936170",
+        "id1000018572936172"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 0,
-      "scheduled_fixtures_without_snapshot": 1,
+      "remaining_prematch_fixture_ids": [
+        "id1000018572936162",
+        "id1000018572936164",
+        "id1000018572936166",
+        "id1000018572936170",
+        "id1000018572936172"
+      ],
+      "next_kickoff": "2026-12-06T13:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 5,
+      "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:00:53.166704+00:00",
+      "odds_fixture_rows": 5,
+      "strict_snapshots": 5,
+      "market_reason_counts": {
+        "OK": 5
+      }
     },
     {
       "canonical_competition_id": "GRC-0002",
       "tournament_id": 186,
       "tournament_name": "Super League Greece 2",
       "country": "Greece",
-      "scheduled_fixtures": 3,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000018674172580",
-        "id1000018674172586",
-        "id1000018674172592"
+        "id1000018674172582",
+        "id1000018674172584",
+        "id1000018674172594",
+        "id1000018674172832"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
-      "scheduled_fixtures_without_snapshot": 1,
+      "remaining_prematch_fixture_ids": [
+        "id1000018674172582",
+        "id1000018674172584",
+        "id1000018674172594",
+        "id1000018674172832"
+      ],
+      "next_kickoff": "2026-12-06T10:30:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 4,
+      "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-10-14T11:37:42.338548+00:00"
+      "last_market_request_at": "2026-12-06T08:01:01.693426+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
+      "market_reason_counts": {
+        "OK": 4
+      }
     },
     {
       "canonical_competition_id": "HUN-0001",
@@ -390,25 +471,27 @@
       "tournament_name": "Nemzeti Bajnoksag I",
       "country": "Hungary",
       "scheduled_fixtures": 3,
-      "remaining_prematch_fixtures": 1,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000018772302710",
-        "id1000018772302712",
-        "id1000018772302714"
+        "id1000018772302708",
+        "id1000018772302716",
+        "id1000018772302718"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000018772302712"
+        "id1000018772302708",
+        "id1000018772302716",
+        "id1000018772302718"
       ],
-      "next_kickoff": "2026-12-05T18:15:00+00:00",
+      "next_kickoff": "2026-12-06T13:15:00+00:00",
       "reason": "OBSERVED",
       "fixtures_captured_today": 3,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:03.971004+00:00",
-      "odds_fixture_rows": 1,
-      "strict_snapshots": 1,
+      "last_market_request_at": "2026-12-06T08:01:04.345759+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
       "market_reason_counts": {
-        "OK": 1
+        "OK": 3
       }
     },
     {
@@ -421,7 +504,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -432,37 +515,31 @@
       "tournament_id": 19,
       "tournament_name": "FA Cup",
       "country": "England",
-      "scheduled_fixtures": 13,
-      "remaining_prematch_fixtures": 2,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000001976511408",
-        "id1000001976511412",
-        "id1000001976511414",
-        "id1000001976511418",
-        "id1000001976511424",
-        "id1000001976511426",
-        "id1000001976511428",
-        "id1000001976511430",
-        "id1000001976511432",
-        "id1000001976511434",
-        "id1000001976511436",
-        "id1000001976511442",
-        "id1000001976511444"
+        "id1000001976511416",
+        "id1000001976511420",
+        "id1000001976511422",
+        "id1000001976511438"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000001976511424",
-        "id1000001976511430"
+        "id1000001976511416",
+        "id1000001976511420",
+        "id1000001976511422",
+        "id1000001976511438"
       ],
-      "next_kickoff": "2026-12-05T17:15:00+00:00",
-      "reason": "UNMAPPED",
-      "fixtures_captured_today": 9,
-      "scheduled_fixtures_without_snapshot": 4,
-      "uncaptured_remaining_prematch_fixtures": 2,
-      "last_market_request_at": "2026-12-05T17:00:58.418005+00:00",
-      "odds_fixture_rows": 2,
-      "strict_snapshots": 0,
+      "next_kickoff": "2026-12-06T12:15:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 1,
+      "scheduled_fixtures_without_snapshot": 3,
+      "uncaptured_remaining_prematch_fixtures": 3,
+      "last_market_request_at": "2026-12-06T08:00:56.185404+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 1,
       "market_reason_counts": {
-        "MASTER_CLUB_UNMAPPED": 2
+        "MASTER_CLUB_UNMAPPED": 3,
+        "OK": 1
       }
     },
     {
@@ -475,7 +552,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -491,7 +568,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -507,7 +584,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -523,7 +600,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -534,61 +611,22 @@
       "tournament_id": 199,
       "tournament_name": "Macedonian First Football League",
       "country": "North Macedonia",
-      "scheduled_fixtures": 1,
-      "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [
-        "id1000019972045858"
-      ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 1,
-      "scheduled_fixtures_without_snapshot": 0,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
-    },
-    {
-      "canonical_competition_id": "NOR-0001",
-      "tournament_id": 20,
-      "tournament_name": "Eliteserien",
-      "country": "Norway",
       "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000002067015510",
-        "id1000002067015512"
-      ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
-      "scheduled_fixtures_without_snapshot": 0,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
-    },
-    {
-      "canonical_competition_id": "NIR-0001",
-      "tournament_id": 200,
-      "tournament_name": "NIFL Premiership",
-      "country": "Northern Ireland",
-      "scheduled_fixtures": 5,
-      "remaining_prematch_fixtures": 1,
-      "scheduled_fixture_ids": [
-        "id1000020072346446",
-        "id1000020072346448",
-        "id1000020072346450",
-        "id1000020072346454",
-        "id1000020072346456"
+        "id1000019972045862",
+        "id1000019972045864"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000020072346454"
+        "id1000019972045862",
+        "id1000019972045864"
       ],
-      "next_kickoff": "2026-12-05T18:00:00+00:00",
+      "next_kickoff": "2026-12-06T11:00:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 5,
-      "scheduled_fixtures_without_snapshot": 0,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:03.971004+00:00",
+      "fixtures_captured_today": 1,
+      "scheduled_fixtures_without_snapshot": 1,
+      "uncaptured_remaining_prematch_fixtures": 1,
+      "last_market_request_at": "2026-12-06T08:01:09.487128+00:00",
       "odds_fixture_rows": 1,
       "strict_snapshots": 1,
       "market_reason_counts": {
@@ -596,30 +634,83 @@
       }
     },
     {
+      "canonical_competition_id": "NOR-0001",
+      "tournament_id": 20,
+      "tournament_name": "Eliteserien",
+      "country": "Norway",
+      "scheduled_fixtures": 6,
+      "remaining_prematch_fixtures": 6,
+      "scheduled_fixture_ids": [
+        "id1000002067015498",
+        "id1000002067015500",
+        "id1000002067015502",
+        "id1000002067015506",
+        "id1000002067015508",
+        "id1000002077318020"
+      ],
+      "remaining_prematch_fixture_ids": [
+        "id1000002067015498",
+        "id1000002067015500",
+        "id1000002067015502",
+        "id1000002067015506",
+        "id1000002067015508",
+        "id1000002077318020"
+      ],
+      "next_kickoff": "2026-12-06T13:30:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 6,
+      "scheduled_fixtures_without_snapshot": 0,
+      "uncaptured_remaining_prematch_fixtures": 0,
+      "last_market_request_at": "2026-12-06T08:00:53.166704+00:00",
+      "odds_fixture_rows": 6,
+      "strict_snapshots": 6,
+      "market_reason_counts": {
+        "OK": 6
+      }
+    },
+    {
+      "canonical_competition_id": "NIR-0001",
+      "tournament_id": 200,
+      "tournament_name": "NIFL Premiership",
+      "country": "Northern Ireland",
+      "scheduled_fixtures": 0,
+      "remaining_prematch_fixtures": 0,
+      "scheduled_fixture_ids": [],
+      "remaining_prematch_fixture_ids": [],
+      "next_kickoff": null,
+      "reason": "NO_MATCHES",
+      "fixtures_captured_today": 0,
+      "scheduled_fixtures_without_snapshot": 0,
+      "uncaptured_remaining_prematch_fixtures": 0,
+      "last_market_request_at": null
+    },
+    {
       "canonical_competition_id": "POL-0001",
       "tournament_id": 202,
       "tournament_name": "Ekstraklasa",
       "country": "Poland",
       "scheduled_fixtures": 3,
-      "remaining_prematch_fixtures": 1,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000020272043364",
-        "id1000020272043368",
-        "id1000020272043374"
+        "id1000020272043370",
+        "id1000020272043372",
+        "id1000020272043376"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000020272043374"
+        "id1000020272043370",
+        "id1000020272043372",
+        "id1000020272043376"
       ],
-      "next_kickoff": "2026-12-05T19:15:00+00:00",
+      "next_kickoff": "2026-12-06T11:15:00+00:00",
       "reason": "OBSERVED",
       "fixtures_captured_today": 3,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:06.822853+00:00",
-      "odds_fixture_rows": 1,
-      "strict_snapshots": 1,
+      "last_market_request_at": "2026-12-06T08:01:06.972146+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
       "market_reason_counts": {
-        "OK": 1
+        "OK": 3
       }
     },
     {
@@ -632,7 +723,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -643,18 +734,13 @@
       "tournament_id": 206,
       "tournament_name": "Scottish Championship",
       "country": "Scotland",
-      "scheduled_fixtures": 4,
+      "scheduled_fixtures": 0,
       "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [
-        "id1000020672202750",
-        "id1000020672202754",
-        "id1000020672202756",
-        "id1000020672202758"
-      ],
+      "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 4,
+      "reason": "NO_MATCHES",
+      "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
       "last_market_request_at": "2026-10-13T14:29:57.654619+00:00"
@@ -669,7 +755,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -680,39 +766,58 @@
       "tournament_id": 210,
       "tournament_name": "Serbian SuperLiga",
       "country": "Serbia",
-      "scheduled_fixtures": 1,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000021072083170"
+        "id1000021072083166",
+        "id1000021072083168",
+        "id1000021072083174",
+        "id1000021072083176"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 1,
-      "scheduled_fixtures_without_snapshot": 0,
+      "remaining_prematch_fixture_ids": [
+        "id1000021072083166",
+        "id1000021072083168",
+        "id1000021072083174"
+      ],
+      "next_kickoff": "2026-12-06T12:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 3,
+      "scheduled_fixtures_without_snapshot": 1,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:01.693426+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 3,
+      "market_reason_counts": {
+        "NOT_PREMATCH_WITH_ODDS": 1,
+        "OK": 3
+      }
     },
     {
       "canonical_competition_id": "SVK-0001",
       "tournament_id": 211,
       "tournament_name": "Slovak Super Liga",
       "country": "Slovakia",
-      "scheduled_fixtures": 4,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 2,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000021172042360",
-        "id1000021172042362",
-        "id1000021172042364",
-        "id1000021172042368"
+        "id1000021172042366",
+        "id1000021172042370"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 4,
+      "remaining_prematch_fixture_ids": [
+        "id1000021172042366",
+        "id1000021172042370"
+      ],
+      "next_kickoff": "2026-12-06T14:30:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 2,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:14.514965+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 2,
+      "market_reason_counts": {
+        "OK": 2
+      }
     },
     {
       "canonical_competition_id": "SVN-0001",
@@ -720,47 +825,56 @@
       "tournament_name": "Slovenian PrvaLiga",
       "country": "Slovenia",
       "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000021272278560",
-        "id1000021272278562"
+        "id1000021272278558",
+        "id1000021272278564"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
+      "remaining_prematch_fixture_ids": [
+        "id1000021272278558",
+        "id1000021272278564"
+      ],
+      "next_kickoff": "2026-12-06T14:00:00+00:00",
+      "reason": "OBSERVED",
       "fixtures_captured_today": 2,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:12.108090+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 2,
+      "market_reason_counts": {
+        "OK": 2
+      }
     },
     {
       "canonical_competition_id": "CHE-0001",
       "tournament_id": 215,
       "tournament_name": "Swiss Super League",
       "country": "Switzerland",
-      "scheduled_fixtures": 6,
-      "remaining_prematch_fixtures": 1,
+      "scheduled_fixtures": 5,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000021572177032",
-        "id1000021572177034",
-        "id1000021572177036",
-        "id1000021574379786",
-        "id1000021574379788",
-        "id1000021574379790"
+        "id1000021572177038",
+        "id1000021572177042",
+        "id1000021574375416",
+        "id1000021574379792",
+        "id1000021574379794"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000021574379790"
+        "id1000021574375416",
+        "id1000021574379792",
+        "id1000021574379794"
       ],
-      "next_kickoff": "2026-12-05T19:30:00+00:00",
+      "next_kickoff": "2026-12-06T13:00:00+00:00",
       "reason": "OBSERVED",
       "fixtures_captured_today": 3,
-      "scheduled_fixtures_without_snapshot": 3,
+      "scheduled_fixtures_without_snapshot": 2,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:06.822853+00:00",
-      "odds_fixture_rows": 1,
-      "strict_snapshots": 1,
+      "last_market_request_at": "2026-12-06T08:01:04.345759+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
       "market_reason_counts": {
-        "OK": 1
+        "OK": 3
       }
     },
     {
@@ -769,18 +883,27 @@
       "tournament_name": "Swiss Challenge League",
       "country": "Switzerland",
       "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000021672176660",
-        "id1000021672176666"
+        "id1000021672176662",
+        "id1000021672176664"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
-      "scheduled_fixtures_without_snapshot": 0,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "remaining_prematch_fixture_ids": [
+        "id1000021672176662",
+        "id1000021672176664"
+      ],
+      "next_kickoff": "2026-12-06T13:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 1,
+      "scheduled_fixtures_without_snapshot": 1,
+      "uncaptured_remaining_prematch_fixtures": 1,
+      "last_market_request_at": "2026-12-06T08:01:12.108090+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 1,
+      "market_reason_counts": {
+        "AMBIGUOUS_OR_MISSING_MAIN_OU": 1,
+        "OK": 1
+      }
     },
     {
       "canonical_competition_id": "DEU-0004",
@@ -792,7 +915,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -803,21 +926,28 @@
       "tournament_id": 218,
       "tournament_name": "Ukrainian Premier League",
       "country": "Ukraine",
-      "scheduled_fixtures": 4,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000021872409824",
-        "id1000021872409834",
-        "id1000021872409838",
-        "id1000021872410084"
+        "id1000021872409830",
+        "id1000021872409832",
+        "id1000021872410082"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 3,
+      "remaining_prematch_fixture_ids": [
+        "id1000021872409832",
+        "id1000021872410082"
+      ],
+      "next_kickoff": "2026-12-06T11:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 2,
       "scheduled_fixtures_without_snapshot": 1,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:09.487128+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 2,
+      "market_reason_counts": {
+        "OK": 2
+      }
     },
     {
       "canonical_competition_id": "NOR-0002",
@@ -829,7 +959,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -840,19 +970,29 @@
       "tournament_id": 222,
       "tournament_name": "Premier League of Bosnia and Herzegovina",
       "country": "Bosnia and Herzegovina",
-      "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000022276161584",
-        "id1000022276161592"
+        "id1000022276161586",
+        "id1000022276161588",
+        "id1000022276161590"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
+      "remaining_prematch_fixture_ids": [
+        "id1000022276161586",
+        "id1000022276161588",
+        "id1000022276161590"
+      ],
+      "next_kickoff": "2026-12-06T12:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 3,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:01.693426+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
+      "market_reason_counts": {
+        "OK": 3
+      }
     },
     {
       "canonical_competition_id": "SVK-0002",
@@ -864,7 +1004,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -875,26 +1015,30 @@
       "tournament_id": 23,
       "tournament_name": "Serie A",
       "country": "Italy",
-      "scheduled_fixtures": 3,
-      "remaining_prematch_fixtures": 1,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000002371945450",
-        "id1000002371945460",
-        "id1000002371945462"
+        "id1000002371945452",
+        "id1000002371945454",
+        "id1000002371945456",
+        "id1000002371945458"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000002371945462"
+        "id1000002371945452",
+        "id1000002371945454",
+        "id1000002371945456",
+        "id1000002371945458"
       ],
-      "next_kickoff": "2026-12-05T19:45:00+00:00",
+      "next_kickoff": "2026-12-06T11:30:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 3,
+      "fixtures_captured_today": 4,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:09.601791+00:00",
-      "odds_fixture_rows": 1,
-      "strict_snapshots": 1,
+      "last_market_request_at": "2026-12-06T08:00:59.008157+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
       "market_reason_counts": {
-        "OK": 1
+        "OK": 4
       }
     },
     {
@@ -902,27 +1046,30 @@
       "tournament_id": 238,
       "tournament_name": "Primeira Liga",
       "country": "Portugal",
-      "scheduled_fixtures": 3,
-      "remaining_prematch_fixtures": 2,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000023872531040",
-        "id1000023872531046",
-        "id1000023872531050"
+        "id1000023872531038",
+        "id1000023872531042",
+        "id1000023872531044",
+        "id1000023872531048"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000023872531040",
-        "id1000023872531050"
+        "id1000023872531038",
+        "id1000023872531042",
+        "id1000023872531044",
+        "id1000023872531048"
       ],
-      "next_kickoff": "2026-12-05T18:00:00+00:00",
+      "next_kickoff": "2026-12-06T15:30:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 3,
+      "fixtures_captured_today": 4,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:03.971004+00:00",
-      "odds_fixture_rows": 2,
-      "strict_snapshots": 2,
+      "last_market_request_at": "2026-12-06T08:00:59.008157+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
       "market_reason_counts": {
-        "OK": 2
+        "OK": 4
       }
     },
     {
@@ -930,34 +1077,44 @@
       "tournament_id": 239,
       "tournament_name": "Liga Portugal 2",
       "country": "Portugal",
-      "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000023972531708",
-        "id1000023972531712"
+        "id1000023972531702",
+        "id1000023972531710",
+        "id1000023972531714",
+        "id1000023972531716"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
+      "remaining_prematch_fixture_ids": [
+        "id1000023972531702",
+        "id1000023972531710",
+        "id1000023972531714",
+        "id1000023972531716"
+      ],
+      "next_kickoff": "2026-12-06T11:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 4,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:00:56.185404+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
+      "market_reason_counts": {
+        "OK": 4
+      }
     },
     {
       "canonical_competition_id": "ENG-0003",
       "tournament_id": 24,
       "tournament_name": "League One",
       "country": "England",
-      "scheduled_fixtures": 1,
+      "scheduled_fixtures": 0,
       "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [
-        "id1000002476661162"
-      ],
+      "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 1,
+      "reason": "NO_MATCHES",
+      "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
       "last_market_request_at": "2026-10-15T17:09:28.466624+00:00"
@@ -967,35 +1124,42 @@
       "tournament_id": 247,
       "tournament_name": "Bulgarian First League",
       "country": "Bulgaria",
-      "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000024771998308",
-        "id1000024771998310"
+        "id1000024771998298",
+        "id1000024771998304",
+        "id1000024771998306"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
+      "remaining_prematch_fixture_ids": [
+        "id1000024771998298",
+        "id1000024771998304",
+        "id1000024771998306"
+      ],
+      "next_kickoff": "2026-12-06T10:45:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 3,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:01.693426+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
+      "market_reason_counts": {
+        "OK": 3
+      }
     },
     {
       "canonical_competition_id": "ENG-0004",
       "tournament_id": 25,
       "tournament_name": "League Two",
       "country": "England",
-      "scheduled_fixtures": 2,
+      "scheduled_fixtures": 0,
       "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [
-        "id1000002576126302",
-        "id1000002576714880"
-      ],
+      "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
+      "reason": "NO_MATCHES",
+      "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
       "last_market_request_at": null
@@ -1005,57 +1169,36 @@
       "tournament_id": 254,
       "tournament_name": "Cymru Premier",
       "country": "Wales",
-      "scheduled_fixtures": 6,
-      "remaining_prematch_fixtures": 5,
-      "scheduled_fixture_ids": [
-        "id1000025472522202",
-        "id1000025472522204",
-        "id1000025472522206",
-        "id1000025472522208",
-        "id1000025472522212",
-        "id1000025472522214"
-      ],
-      "remaining_prematch_fixture_ids": [
-        "id1000025472522202",
-        "id1000025472522204",
-        "id1000025472522206",
-        "id1000025472522208",
-        "id1000025472522214"
-      ],
-      "next_kickoff": "2026-12-05T17:15:00+00:00",
-      "reason": "OBSERVED",
-      "fixtures_captured_today": 6,
+      "scheduled_fixtures": 0,
+      "remaining_prematch_fixtures": 0,
+      "scheduled_fixture_ids": [],
+      "remaining_prematch_fixture_ids": [],
+      "next_kickoff": null,
+      "reason": "NO_MATCHES",
+      "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:00:58.418005+00:00",
-      "odds_fixture_rows": 5,
-      "strict_snapshots": 5,
-      "market_reason_counts": {
-        "OK": 5
-      }
+      "last_market_request_at": null
     },
     {
       "canonical_competition_id": "ISR-0001",
       "tournament_id": 266,
       "tournament_name": "Israeli Premier League",
       "country": "Israel",
-      "scheduled_fixtures": 4,
+      "scheduled_fixtures": 1,
       "remaining_prematch_fixtures": 1,
       "scheduled_fixture_ids": [
-        "id1000026672225466",
-        "id1000026672225468",
-        "id1000026672225470",
-        "id1000026672225472"
+        "id1000026672225464"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000026672225466"
+        "id1000026672225464"
       ],
-      "next_kickoff": "2026-12-05T17:30:00+00:00",
+      "next_kickoff": "2026-12-06T18:30:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 4,
+      "fixtures_captured_today": 1,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:01.305866+00:00",
+      "last_market_request_at": "2026-12-06T08:01:19.368993+00:00",
       "odds_fixture_rows": 1,
       "strict_snapshots": 1,
       "market_reason_counts": {
@@ -1072,7 +1215,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1088,7 +1231,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1104,7 +1247,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1120,7 +1263,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1136,7 +1279,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1147,31 +1290,28 @@
       "tournament_id": 34,
       "tournament_name": "Ligue 1",
       "country": "France",
-      "scheduled_fixtures": 5,
-      "remaining_prematch_fixtures": 4,
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000003472036328",
-        "id1000003472036330",
-        "id1000003472036334",
-        "id1000003472036336",
-        "id1000003472036340"
+        "id1000003472036332",
+        "id1000003472036338",
+        "id1000003472036344"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000003472036328",
-        "id1000003472036334",
-        "id1000003472036336",
-        "id1000003472036340"
+        "id1000003472036332",
+        "id1000003472036338",
+        "id1000003472036344"
       ],
-      "next_kickoff": "2026-12-05T19:45:00+00:00",
+      "next_kickoff": "2026-12-06T14:00:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 5,
+      "fixtures_captured_today": 3,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:06.822853+00:00",
-      "odds_fixture_rows": 4,
-      "strict_snapshots": 4,
+      "last_market_request_at": "2026-12-06T08:01:06.972146+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
       "market_reason_counts": {
-        "OK": 4
+        "OK": 3
       }
     },
     {
@@ -1184,7 +1324,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1195,28 +1335,26 @@
       "tournament_id": 35,
       "tournament_name": "Bundesliga",
       "country": "Germany",
-      "scheduled_fixtures": 6,
-      "remaining_prematch_fixtures": 1,
+      "scheduled_fixtures": 2,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000003572513348",
-        "id1000003572513350",
-        "id1000003572513352",
-        "id1000003572513354",
-        "id1000003572513356",
-        "id1000003572513358"
+        "id1000003572513360",
+        "id1000003572513362"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000003572513354"
+        "id1000003572513360",
+        "id1000003572513362"
       ],
-      "next_kickoff": "2026-12-05T17:30:00+00:00",
+      "next_kickoff": "2026-12-06T14:30:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 5,
+      "fixtures_captured_today": 1,
       "scheduled_fixtures_without_snapshot": 1,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:01.305866+00:00",
-      "odds_fixture_rows": 1,
+      "uncaptured_remaining_prematch_fixtures": 1,
+      "last_market_request_at": "2026-12-06T08:01:14.514965+00:00",
+      "odds_fixture_rows": 2,
       "strict_snapshots": 1,
       "market_reason_counts": {
+        "AMBIGUOUS_OR_MISSING_MAIN_OU": 1,
         "OK": 1
       }
     },
@@ -1225,30 +1363,16 @@
       "tournament_id": 36,
       "tournament_name": "Scottish Premiership",
       "country": "Scotland",
-      "scheduled_fixtures": 6,
-      "remaining_prematch_fixtures": 1,
-      "scheduled_fixture_ids": [
-        "id1000003672201754",
-        "id1000003672201756",
-        "id1000003672201758",
-        "id1000003672201760",
-        "id1000003672201762",
-        "id1000003672201764"
-      ],
-      "remaining_prematch_fixture_ids": [
-        "id1000003672201764"
-      ],
-      "next_kickoff": "2026-12-05T17:30:00+00:00",
-      "reason": "OBSERVED",
-      "fixtures_captured_today": 5,
-      "scheduled_fixtures_without_snapshot": 1,
+      "scheduled_fixtures": 0,
+      "remaining_prematch_fixtures": 0,
+      "scheduled_fixture_ids": [],
+      "remaining_prematch_fixture_ids": [],
+      "next_kickoff": null,
+      "reason": "NO_MATCHES",
+      "fixtures_captured_today": 0,
+      "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:01.305866+00:00",
-      "odds_fixture_rows": 1,
-      "strict_snapshots": 1,
-      "market_reason_counts": {
-        "OK": 1
-      }
+      "last_market_request_at": null
     },
     {
       "canonical_competition_id": "NLD-0001",
@@ -1256,28 +1380,29 @@
       "tournament_name": "Eredivisie",
       "country": "Netherlands",
       "scheduled_fixtures": 4,
-      "remaining_prematch_fixtures": 3,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000003772041288",
-        "id1000003772041290",
-        "id1000003772041296",
-        "id1000003772041300"
+        "id1000003772041284",
+        "id1000003772041286",
+        "id1000003772041292",
+        "id1000003772041294"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000003772041288",
-        "id1000003772041290",
-        "id1000003772041296"
+        "id1000003772041284",
+        "id1000003772041286",
+        "id1000003772041292",
+        "id1000003772041294"
       ],
-      "next_kickoff": "2026-12-05T17:45:00+00:00",
+      "next_kickoff": "2026-12-06T11:15:00+00:00",
       "reason": "OBSERVED",
       "fixtures_captured_today": 4,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:01.305866+00:00",
-      "odds_fixture_rows": 3,
-      "strict_snapshots": 3,
+      "last_market_request_at": "2026-12-06T08:00:56.185404+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
       "market_reason_counts": {
-        "OK": 3
+        "OK": 4
       }
     },
     {
@@ -1290,7 +1415,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1301,34 +1426,56 @@
       "tournament_id": 39,
       "tournament_name": "Danish Superliga",
       "country": "Denmark",
-      "scheduled_fixtures": 1,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000003971925128"
+        "id1000003971925120",
+        "id1000003971925122",
+        "id1000003971925124",
+        "id1000003971925126"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 1,
+      "remaining_prematch_fixture_ids": [
+        "id1000003971925120",
+        "id1000003971925122",
+        "id1000003971925124",
+        "id1000003971925126"
+      ],
+      "next_kickoff": "2026-12-06T13:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 4,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:00:59.008157+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
+      "market_reason_counts": {
+        "OK": 4
+      }
     },
     {
       "canonical_competition_id": "SWE-0001",
       "tournament_id": 40,
       "tournament_name": "Allsvenskan",
       "country": "Sweden",
-      "scheduled_fixtures": 0,
-      "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
-      "fixtures_captured_today": 0,
+      "scheduled_fixtures": 1,
+      "remaining_prematch_fixtures": 1,
+      "scheduled_fixture_ids": [
+        "id1000004076445422"
+      ],
+      "remaining_prematch_fixture_ids": [
+        "id1000004076445422"
+      ],
+      "next_kickoff": "2026-12-06T13:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 1,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-10-12T15:31:04.951721+00:00"
+      "last_market_request_at": "2026-12-06T08:01:19.368993+00:00",
+      "odds_fixture_rows": 1,
+      "strict_snapshots": 1,
+      "market_reason_counts": {
+        "OK": 1
+      }
     },
     {
       "canonical_competition_id": "FIN-0001",
@@ -1340,7 +1487,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1351,27 +1498,28 @@
       "tournament_id": 44,
       "tournament_name": "2. Bundesliga",
       "country": "Germany",
-      "scheduled_fixtures": 4,
-      "remaining_prematch_fixtures": 1,
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000004472514018",
-        "id1000004472514022",
-        "id1000004472514024",
-        "id1000004472514026"
+        "id1000004472514014",
+        "id1000004472514016",
+        "id1000004472514020"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000004472514018"
+        "id1000004472514014",
+        "id1000004472514016",
+        "id1000004472514020"
       ],
-      "next_kickoff": "2026-12-05T19:30:00+00:00",
+      "next_kickoff": "2026-12-06T12:30:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 4,
+      "fixtures_captured_today": 3,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:06.822853+00:00",
-      "odds_fixture_rows": 1,
-      "strict_snapshots": 1,
+      "last_market_request_at": "2026-12-06T08:01:04.345759+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
       "market_reason_counts": {
-        "OK": 1
+        "OK": 3
       }
     },
     {
@@ -1379,25 +1527,28 @@
       "tournament_id": 45,
       "tournament_name": "Austrian Bundesliga",
       "country": "Austria",
-      "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 1,
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000004572345606",
-        "id1000004572345608"
+        "id1000004572345604",
+        "id1000004572345610",
+        "id1000004572345612"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000004572345606"
+        "id1000004572345604",
+        "id1000004572345610",
+        "id1000004572345612"
       ],
-      "next_kickoff": "2026-12-05T18:30:00+00:00",
+      "next_kickoff": "2026-12-06T13:30:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 2,
+      "fixtures_captured_today": 3,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:03.971004+00:00",
-      "odds_fixture_rows": 1,
-      "strict_snapshots": 1,
+      "last_market_request_at": "2026-12-06T08:01:06.972146+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
       "market_reason_counts": {
-        "OK": 1
+        "OK": 3
       }
     },
     {
@@ -1410,7 +1561,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1422,66 +1573,87 @@
       "tournament_name": "Danish 1st Division",
       "country": "Denmark",
       "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000004772044438",
-        "id1000004772044440"
+        "id1000004772044430",
+        "id1000004772044436"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
+      "remaining_prematch_fixture_ids": [
+        "id1000004772044430",
+        "id1000004772044436"
+      ],
+      "next_kickoff": "2026-12-06T13:00:00+00:00",
+      "reason": "OBSERVED",
       "fixtures_captured_today": 2,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:12.108090+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 2,
+      "market_reason_counts": {
+        "OK": 2
+      }
     },
     {
       "canonical_competition_id": "TUR-0001",
       "tournament_id": 52,
       "tournament_name": "Super Lig",
       "country": "Turkey",
-      "scheduled_fixtures": 3,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000005272723362",
-        "id1000005272723364",
-        "id1000005272723368"
+        "id1000005272723358",
+        "id1000005272723366",
+        "id1000005272723372",
+        "id1000005272723374"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 3,
+      "remaining_prematch_fixture_ids": [
+        "id1000005272723358",
+        "id1000005272723366",
+        "id1000005272723372",
+        "id1000005272723374"
+      ],
+      "next_kickoff": "2026-12-06T10:30:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 4,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:00:56.185404+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
+      "market_reason_counts": {
+        "OK": 4
+      }
     },
     {
       "canonical_competition_id": "ITA-0002",
       "tournament_id": 53,
       "tournament_name": "Serie B",
       "country": "Italy",
-      "scheduled_fixtures": 5,
-      "remaining_prematch_fixtures": 1,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000005373093182",
-        "id1000005373093188",
-        "id1000005373093190",
-        "id1000005373093192",
-        "id1000005373093194"
+        "id1000005373093180",
+        "id1000005373093184",
+        "id1000005373093186",
+        "id1000005373093198"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000005373093188"
+        "id1000005373093180",
+        "id1000005373093184",
+        "id1000005373093186",
+        "id1000005373093198"
       ],
-      "next_kickoff": "2026-12-05T18:30:00+00:00",
+      "next_kickoff": "2026-12-06T14:00:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 5,
+      "fixtures_captured_today": 4,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:03.971004+00:00",
-      "odds_fixture_rows": 1,
-      "strict_snapshots": 1,
+      "last_market_request_at": "2026-12-06T08:00:59.008157+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
       "market_reason_counts": {
-        "OK": 1
+        "OK": 4
       }
     },
     {
@@ -1494,7 +1666,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1505,28 +1677,32 @@
       "tournament_id": 54,
       "tournament_name": "LaLiga 2",
       "country": "Spain",
-      "scheduled_fixtures": 4,
-      "remaining_prematch_fixtures": 2,
+      "scheduled_fixtures": 5,
+      "remaining_prematch_fixtures": 5,
       "scheduled_fixture_ids": [
-        "id1000005472477648",
-        "id1000005472477662",
-        "id1000005472477664",
-        "id1000005472477668"
+        "id1000005472477652",
+        "id1000005472477654",
+        "id1000005472477656",
+        "id1000005472477660",
+        "id1000005472477666"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000005472477648",
-        "id1000005472477668"
+        "id1000005472477652",
+        "id1000005472477654",
+        "id1000005472477656",
+        "id1000005472477660",
+        "id1000005472477666"
       ],
-      "next_kickoff": "2026-12-05T17:30:00+00:00",
+      "next_kickoff": "2026-12-06T13:00:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 4,
+      "fixtures_captured_today": 5,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-12-05T17:01:06.822853+00:00",
-      "odds_fixture_rows": 2,
-      "strict_snapshots": 2,
+      "last_market_request_at": "2026-12-06T08:00:53.166704+00:00",
+      "odds_fixture_rows": 5,
+      "strict_snapshots": 5,
       "market_reason_counts": {
-        "OK": 2
+        "OK": 5
       }
     },
     {
@@ -1539,7 +1715,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1550,45 +1726,54 @@
       "tournament_id": 562,
       "tournament_name": "Liga II",
       "country": "Romania",
-      "scheduled_fixtures": 9,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 1,
+      "remaining_prematch_fixtures": 1,
       "scheduled_fixture_ids": [
-        "id1000056273086786",
-        "id1000056273086790",
-        "id1000056273086792",
-        "id1000056273086794",
-        "id1000056273086796",
-        "id1000056273086798",
-        "id1000056273086800",
-        "id1000056273086802",
-        "id1000056273323818"
+        "id1000056273086804"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 7,
-      "scheduled_fixtures_without_snapshot": 2,
+      "remaining_prematch_fixture_ids": [
+        "id1000056273086804"
+      ],
+      "next_kickoff": "2026-12-06T10:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 1,
+      "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:16.752581+00:00",
+      "odds_fixture_rows": 1,
+      "strict_snapshots": 1,
+      "market_reason_counts": {
+        "OK": 1
+      }
     },
     {
       "canonical_competition_id": "MLT-0001",
       "tournament_id": 629,
       "tournament_name": "Maltese Premier League",
       "country": "Malta",
-      "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 3,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000062976462940",
-        "id1000062976462942"
+        "id1000062976462944",
+        "id1000062976463338",
+        "id1000062976463340"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
+      "remaining_prematch_fixture_ids": [
+        "id1000062976462944",
+        "id1000062976463338",
+        "id1000062976463340"
+      ],
+      "next_kickoff": "2026-12-06T10:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 3,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-10-14T11:37:42.338548+00:00"
+      "last_market_request_at": "2026-12-06T08:01:06.972146+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
+      "market_reason_counts": {
+        "OK": 3
+      }
     },
     {
       "canonical_competition_id": "ARM-0001",
@@ -1596,18 +1781,26 @@
       "tournament_name": "Armenian Premier League",
       "country": "Armenia",
       "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000067175881486",
-        "id1000067175881488"
+        "id1000067175881490",
+        "id1000067175881492"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
+      "remaining_prematch_fixture_ids": [
+        "id1000067175881490",
+        "id1000067175881492"
+      ],
+      "next_kickoff": "2026-12-06T12:00:00+00:00",
+      "reason": "OBSERVED",
       "fixtures_captured_today": 2,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:09.487128+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 2,
+      "market_reason_counts": {
+        "OK": 2
+      }
     },
     {
       "canonical_competition_id": "FRO-0001",
@@ -1619,7 +1812,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1635,7 +1828,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1651,7 +1844,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1662,19 +1855,14 @@
       "tournament_id": 685,
       "tournament_name": "Moldovan Super Liga",
       "country": "Moldova",
-      "scheduled_fixtures": 4,
+      "scheduled_fixtures": 0,
       "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [
-        "id1000068573866654",
-        "id1000068573866656",
-        "id1000068573866658",
-        "id1000068573866660"
-      ],
+      "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 3,
-      "scheduled_fixtures_without_snapshot": 1,
+      "reason": "NO_MATCHES",
+      "fixtures_captured_today": 0,
+      "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
       "last_market_request_at": null
     },
@@ -1683,54 +1871,78 @@
       "tournament_id": 690,
       "tournament_name": "Luxembourg National Division",
       "country": "Luxembourg",
-      "scheduled_fixtures": 0,
-      "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
-      "fixtures_captured_today": 0,
+      "scheduled_fixtures": 8,
+      "remaining_prematch_fixtures": 8,
+      "scheduled_fixture_ids": [
+        "id1000069072963886",
+        "id1000069072963888",
+        "id1000069072963890",
+        "id1000069072963892",
+        "id1000069072963894",
+        "id1000069072963896",
+        "id1000069072963900",
+        "id1000069072963902"
+      ],
+      "remaining_prematch_fixture_ids": [
+        "id1000069072963886",
+        "id1000069072963888",
+        "id1000069072963890",
+        "id1000069072963892",
+        "id1000069072963894",
+        "id1000069072963896",
+        "id1000069072963900",
+        "id1000069072963902"
+      ],
+      "next_kickoff": "2026-12-06T15:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 8,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:00:53.166704+00:00",
+      "odds_fixture_rows": 8,
+      "strict_snapshots": 8,
+      "market_reason_counts": {
+        "OK": 8
+      }
     },
     {
       "canonical_competition_id": "UKR-0002",
       "tournament_id": 691,
       "tournament_name": "Ukrainian First League",
       "country": "Ukraine",
-      "scheduled_fixtures": 0,
-      "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
-      "fixtures_captured_today": 0,
+      "scheduled_fixtures": 1,
+      "remaining_prematch_fixtures": 1,
+      "scheduled_fixture_ids": [
+        "id1000069177500362"
+      ],
+      "remaining_prematch_fixture_ids": [
+        "id1000069177500362"
+      ],
+      "next_kickoff": "2026-12-06T10:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 1,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:16.752581+00:00",
+      "odds_fixture_rows": 1,
+      "strict_snapshots": 1,
+      "market_reason_counts": {
+        "OK": 1
+      }
     },
     {
       "canonical_competition_id": "CYP-0002",
       "tournament_id": 692,
       "tournament_name": "Cypriot Second Division",
       "country": "Cyprus",
-      "scheduled_fixtures": 7,
+      "scheduled_fixtures": 0,
       "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [
-        "id1000069274084620",
-        "id1000069274084622",
-        "id1000069274084624",
-        "id1000069274084626",
-        "id1000069274084628",
-        "id1000069274084632",
-        "id1000069274084634"
-      ],
+      "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
-      "scheduled_fixtures_without_snapshot": 7,
+      "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
       "last_market_request_at": null
     },
@@ -1744,7 +1956,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1755,17 +1967,13 @@
       "tournament_id": 704,
       "tournament_name": "Erovnuli Liga",
       "country": "Georgia",
-      "scheduled_fixtures": 3,
+      "scheduled_fixtures": 0,
       "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [
-        "id1000070467912908",
-        "id1000070467912910",
-        "id1000070467912912"
-      ],
+      "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 3,
+      "reason": "NO_MATCHES",
+      "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
       "last_market_request_at": null
@@ -1775,16 +1983,25 @@
       "tournament_id": 720,
       "tournament_name": "Kategoria Superiore",
       "country": "Albania",
-      "scheduled_fixtures": 0,
-      "remaining_prematch_fixtures": 0,
-      "scheduled_fixture_ids": [],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "scheduled_fixtures": 2,
+      "remaining_prematch_fixtures": 2,
+      "scheduled_fixture_ids": [
+        "id1000072072814330",
+        "id1000072072814332"
+      ],
+      "remaining_prematch_fixture_ids": [
+        "id1000072072814330",
+        "id1000072072814332"
+      ],
+      "next_kickoff": "2026-12-06T15:00:00+00:00",
+      "reason": "NO_MARKET_RESPONSE",
       "fixtures_captured_today": 0,
-      "scheduled_fixtures_without_snapshot": 0,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "scheduled_fixtures_without_snapshot": 2,
+      "uncaptured_remaining_prematch_fixtures": 2,
+      "last_market_request_at": "2026-12-06T08:01:14.514965+00:00",
+      "odds_fixture_rows": 0,
+      "strict_snapshots": 0,
+      "market_reason_counts": {}
     },
     {
       "canonical_competition_id": "SRB-0002",
@@ -1792,42 +2009,54 @@
       "tournament_name": "Serbian First League",
       "country": "Serbia",
       "scheduled_fixtures": 4,
-      "remaining_prematch_fixtures": 0,
+      "remaining_prematch_fixtures": 3,
       "scheduled_fixture_ids": [
-        "id1000072172121056",
-        "id1000072172121060",
-        "id1000072172121062",
-        "id1000072172121070"
+        "id1000072172121058",
+        "id1000072172121064",
+        "id1000072172121066",
+        "id1000072173221956"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
+      "remaining_prematch_fixture_ids": [
+        "id1000072172121064",
+        "id1000072172121066",
+        "id1000072173221956"
+      ],
+      "next_kickoff": "2026-12-06T12:00:00+00:00",
+      "reason": "OBSERVED",
       "fixtures_captured_today": 3,
       "scheduled_fixtures_without_snapshot": 1,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:04.345759+00:00",
+      "odds_fixture_rows": 3,
+      "strict_snapshots": 3,
+      "market_reason_counts": {
+        "OK": 3
+      }
     },
     {
       "canonical_competition_id": "HRV-0002",
       "tournament_id": 724,
       "tournament_name": "Prva NL",
       "country": "Croatia",
-      "scheduled_fixtures": 5,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 1,
+      "remaining_prematch_fixtures": 1,
       "scheduled_fixture_ids": [
-        "id1000072473070246",
-        "id1000072473070248",
-        "id1000072473070252",
-        "id1000072473070256",
-        "id1000072473070258"
+        "id1000072473070254"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 5,
+      "remaining_prematch_fixture_ids": [
+        "id1000072473070254"
+      ],
+      "next_kickoff": "2026-12-06T11:45:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 1,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-06T08:01:16.752581+00:00",
+      "odds_fixture_rows": 1,
+      "strict_snapshots": 1,
+      "market_reason_counts": {
+        "OK": 1
+      }
     },
     {
       "canonical_competition_id": "ISR-0002",
@@ -1839,7 +2068,7 @@
       "scheduled_fixture_ids": [],
       "remaining_prematch_fixture_ids": [],
       "next_kickoff": null,
-      "reason": "NO_SCHEDULE_EVIDENCE",
+      "reason": "NO_MATCHES",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
@@ -1850,20 +2079,34 @@
       "tournament_id": 738,
       "tournament_name": "Campionato Sammarinese di Calcio",
       "country": "San Marino",
-      "scheduled_fixtures": 3,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 5,
+      "remaining_prematch_fixtures": 5,
       "scheduled_fixture_ids": [
-        "id1000073876224082",
-        "id1000073876224084",
-        "id1000073876224086"
+        "id1000073876224088",
+        "id1000073876224090",
+        "id1000073876224092",
+        "id1000073876224094",
+        "id1000073876224096"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 3,
-      "scheduled_fixtures_without_snapshot": 0,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "remaining_prematch_fixture_ids": [
+        "id1000073876224088",
+        "id1000073876224090",
+        "id1000073876224092",
+        "id1000073876224094",
+        "id1000073876224096"
+      ],
+      "next_kickoff": "2026-12-06T14:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 4,
+      "scheduled_fixtures_without_snapshot": 1,
+      "uncaptured_remaining_prematch_fixtures": 1,
+      "last_market_request_at": "2026-12-06T08:00:53.166704+00:00",
+      "odds_fixture_rows": 5,
+      "strict_snapshots": 4,
+      "market_reason_counts": {
+        "OK": 4,
+        "AMBIGUOUS_OR_MISSING_1X2": 1
+      }
     },
     {
       "canonical_competition_id": "ESP-0001",
@@ -1871,28 +2114,29 @@
       "tournament_name": "LaLiga",
       "country": "Spain",
       "scheduled_fixtures": 4,
-      "remaining_prematch_fixtures": 2,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000000872478752",
-        "id1000000872478758",
-        "id1000000872478760",
-        "id1000000872478764"
+        "id1000000872478748",
+        "id1000000872478750",
+        "id1000000872478754",
+        "id1000000872478756"
       ],
       "remaining_prematch_fixture_ids": [
-        "id1000000872478752",
-        "id1000000872478764"
+        "id1000000872478748",
+        "id1000000872478750",
+        "id1000000872478754",
+        "id1000000872478756"
       ],
-      "next_kickoff": "2026-12-05T17:30:00+00:00",
+      "next_kickoff": "2026-12-06T13:00:00+00:00",
       "reason": "OBSERVED",
-      "fixtures_captured_today": 3,
-      "scheduled_fixtures_without_snapshot": 1,
-      "uncaptured_remaining_prematch_fixtures": 1,
-      "last_market_request_at": "2026-12-05T17:00:58.418005+00:00",
-      "odds_fixture_rows": 2,
-      "strict_snapshots": 1,
+      "fixtures_captured_today": 4,
+      "scheduled_fixtures_without_snapshot": 0,
+      "uncaptured_remaining_prematch_fixtures": 0,
+      "last_market_request_at": "2026-12-06T08:00:56.185404+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
       "market_reason_counts": {
-        "OK": 1,
-        "AMBIGUOUS_OR_MISSING_MAIN_OU": 1
+        "OK": 4
       }
     },
     {
@@ -1900,55 +2144,75 @@
       "tournament_id": 9,
       "tournament_name": "Challenger Pro League",
       "country": "Belgium",
-      "scheduled_fixtures": 3,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 2,
+      "remaining_prematch_fixtures": 2,
       "scheduled_fixture_ids": [
-        "id1000000972302240",
-        "id1000000972302244",
-        "id1000000972302252"
+        "id1000000972302248",
+        "id1000000972302250"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
+      "remaining_prematch_fixture_ids": [
+        "id1000000972302248",
+        "id1000000972302250"
+      ],
+      "next_kickoff": "2026-12-06T15:00:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 1,
       "scheduled_fixtures_without_snapshot": 1,
-      "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": null
+      "uncaptured_remaining_prematch_fixtures": 1,
+      "last_market_request_at": "2026-12-06T08:01:14.514965+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 1,
+      "market_reason_counts": {
+        "AMBIGUOUS_OR_MISSING_MAIN_OU": 1,
+        "OK": 1
+      }
     },
     {
       "canonical_competition_id": "TUR-0002",
       "tournament_id": 98,
       "tournament_name": "TFF 1 Lig",
       "country": "Turkey",
-      "scheduled_fixtures": 2,
-      "remaining_prematch_fixtures": 0,
+      "scheduled_fixtures": 4,
+      "remaining_prematch_fixtures": 4,
       "scheduled_fixture_ids": [
-        "id1000009872735956",
-        "id1000009872735960"
+        "id1000009872735952",
+        "id1000009872735954",
+        "id1000009872735962",
+        "id1000009872735966"
       ],
-      "remaining_prematch_fixture_ids": [],
-      "next_kickoff": null,
-      "reason": "KICKOFF_PASSED_OR_NOT_PREMATCH",
-      "fixtures_captured_today": 2,
+      "remaining_prematch_fixture_ids": [
+        "id1000009872735952",
+        "id1000009872735954",
+        "id1000009872735962",
+        "id1000009872735966"
+      ],
+      "next_kickoff": "2026-12-06T10:30:00+00:00",
+      "reason": "OBSERVED",
+      "fixtures_captured_today": 4,
       "scheduled_fixtures_without_snapshot": 0,
       "uncaptured_remaining_prematch_fixtures": 0,
-      "last_market_request_at": "2026-10-15T14:40:01.084483+00:00"
+      "last_market_request_at": "2026-12-06T08:01:01.693426+00:00",
+      "odds_fixture_rows": 4,
+      "strict_snapshots": 4,
+      "market_reason_counts": {
+        "OK": 4
+      }
     }
   ],
   "forward_scope_policy": "VERIFIED_ACTIVE_MASTER_81_DIVISIONS_PLUS_8_DOMESTIC_CUPS_AND_3_UEFA_CLUB_COMPETITIONS",
   "master_scope_rejections": [],
   "master_scope_excluded_targets": 0,
-  "resolved_competitions": 22,
-  "planned_requests": 6,
+  "resolved_competitions": 54,
+  "planned_requests": 12,
   "max_planned_requests_with_retries": 19,
   "coverage_mode": "MANUAL_FULL_ELIGIBLE_SCOPE",
   "request_budget_policy": "MANUAL_PROVIDER_QUOTA_ONLY",
-  "research_requests_used_today": 60,
-  "research_requests_used_month": 380,
+  "research_requests_used_today": 0,
+  "research_requests_used_month": 400,
   "research_daily_limit": null,
   "research_monthly_limit": null,
   "research_run_limit": 20,
-  "quota_utc_day": "2026-12-05",
+  "quota_utc_day": "2026-12-06",
   "canonical_slots_in_football_day": 4,
   "future_utc_slots": [],
   "future_utc_requests_reserved": 0,
@@ -1957,74 +2221,120 @@
   "canonical_request_reservation": "NONE_FOR_MANUAL",
   "budget_scope": "ODDSPAPI_MANUAL_COLLECTOR_ONLY",
   "schedule_requests_reserved": 1,
-  "coverage_complete": false,
+  "coverage_complete": true,
   "coverage_tournament_ids": [
+    690,
+    20,
+    185,
+    738,
+    54,
+    52,
+    239,
+    37,
     19,
     8,
-    17,
-    1542,
-    254,
-    35,
-    36,
-    266,
-    37,
-    152,
-    200,
+    39,
+    131,
+    53,
     238,
+    23,
+    186,
+    98,
+    247,
+    210,
+    222,
+    721,
+    44,
+    152,
+    215,
     187,
     45,
-    53,
-    44,
-    215,
+    17,
     34,
-    54,
     202,
-    23,
-    182
+    629,
+    172,
+    14189,
+    199,
+    218,
+    671,
+    47,
+    216,
+    170,
+    171,
+    212,
+    35,
+    211,
+    9,
+    720,
+    1542,
+    1135,
+    562,
+    691,
+    724,
+    154,
+    266,
+    40,
+    18,
+    135
   ],
   "account_requests_attempted": 1,
   "account_endpoint_metered": false,
   "account_transient_failures": [],
-  "quota_remaining_before": 133,
+  "quota_remaining_before": 127,
   "account_safety_reserve": 10,
   "account_minimum_requests_through_month_end": 2,
   "account_month_capacity_shortfall": 0,
   "effective_quota_reserve": 0,
-  "budget_reservation_id": "f438a755105f49daa2479706ea0e7ecb",
+  "budget_reservation_id": "4c17e2a5303543adadb320a8a6f5a3ae",
   "research_requests_reserved_this_run": 20,
-  "request_completed_at": "2026-12-05T17:01:09.601791+00:00",
-  "schedule_response_id": "3596e00df647bfbfa2274c1f637248be7622122d8778461f67a8c19d2a7ef1c1",
-  "schedule_observed_at": "2026-12-05T17:00:55.965713+00:00",
+  "request_completed_at": "2026-12-06T08:01:19.368993+00:00",
+  "schedule_response_id": "763c9565c661f1136929e20d87bcd48c489dfe2642922674cec13928d1e1de47",
+  "schedule_observed_at": "2026-12-06T08:00:50.750562+00:00",
   "schedule_requests_used": 1,
-  "fixtures_captured_today": 180,
-  "scheduled_fixtures_without_snapshot": 31,
-  "market_requests_required_all_remaining_competitions": 5,
-  "collection_started_at": "2026-12-05T17:00:51.756461+00:00",
+  "fixtures_captured_today": 143,
+  "scheduled_fixtures_without_snapshot": 20,
+  "market_requests_required_all_remaining_competitions": 11,
+  "collection_started_at": "2026-12-06T08:00:45.957845+00:00",
   "excluded_unrequested_scope_fixtures": 0,
   "invalid_payload_batches": 0,
   "status": "RESEARCH_V2_OBSERVED",
-  "requests_used": 6,
+  "requests_used": 12,
   "rate_limit_retries": 0,
-  "api_fixtures_returned": 170,
-  "excluded_outside_football_day": 135,
-  "football_day_fixtures": 35,
-  "strict_snapshots_this_run": 31,
-  "persisted_snapshot_rows": 14843,
-  "persisted_audit_rows": 14334,
-  "fixtures_seen": 35,
-  "bookmaker_active_fixtures": 35,
-  "fixtures_with_exactly_one_main_ah": 35,
-  "fixtures_with_exactly_one_main_ou": 33,
-  "fixtures_with_both_exact_mainlines": 33,
-  "strict_snapshots": 31,
+  "api_fixtures_returned": 286,
+  "excluded_outside_football_day": 132,
+  "football_day_fixtures": 154,
+  "strict_snapshots_this_run": 143,
+  "persisted_snapshot_rows": 14986,
+  "persisted_audit_rows": 14488,
+  "fixtures_seen": 154,
+  "bookmaker_active_fixtures": 154,
+  "fixtures_with_exactly_one_main_ah": 153,
+  "fixtures_with_exactly_one_main_ou": 150,
+  "fixtures_with_both_exact_mainlines": 150,
+  "strict_snapshots": 143,
   "rejection_counts": {
-    "AMBIGUOUS_OR_MISSING_MAIN_OU": 2,
-    "MASTER_CLUB_UNMAPPED": 2,
-    "OK": 31
+    "AMBIGUOUS_OR_MISSING_1X2": 4,
+    "AMBIGUOUS_OR_MISSING_MAIN_OU": 3,
+    "MASTER_CLUB_UNMAPPED": 3,
+    "NOT_PREMATCH_WITH_ODDS": 1,
+    "OK": 143
   },
   "league_coverage": [
     {
-      "league": "Austria · Austrian Bundesliga",
+      "league": "Armenia · Armenian Premier League",
+      "fixtures": 2,
+      "bookmaker_active": 2,
+      "ah_main_exactly_one": 2,
+      "ou_main_exactly_one": 2,
+      "both_main_exactly_one": 2,
+      "strict_snapshots": 2,
+      "reason_counts": {
+        "OK": 2
+      }
+    },
+    {
+      "league": "Austria · Austrian 2 Liga",
       "fixtures": 1,
       "bookmaker_active": 1,
       "ah_main_exactly_one": 1,
@@ -2036,19 +2346,19 @@
       }
     },
     {
-      "league": "England · FA Cup",
-      "fixtures": 2,
-      "bookmaker_active": 2,
-      "ah_main_exactly_one": 2,
-      "ou_main_exactly_one": 2,
-      "both_main_exactly_one": 2,
-      "strict_snapshots": 0,
+      "league": "Austria · Austrian Bundesliga",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
       "reason_counts": {
-        "MASTER_CLUB_UNMAPPED": 2
+        "OK": 3
       }
     },
     {
-      "league": "England · Premier League",
+      "league": "Belgium · Challenger Pro League",
       "fixtures": 2,
       "bookmaker_active": 2,
       "ah_main_exactly_one": 2,
@@ -2061,7 +2371,103 @@
       }
     },
     {
-      "league": "France · Ligue 1",
+      "league": "Bosnia and Herzegovina · Premier League of Bosnia and Herzegovina",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
+      "reason_counts": {
+        "OK": 3
+      }
+    },
+    {
+      "league": "Bulgaria · Bulgarian First League",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
+      "reason_counts": {
+        "OK": 3
+      }
+    },
+    {
+      "league": "Bulgaria · Bulgarian Second League",
+      "fixtures": 2,
+      "bookmaker_active": 2,
+      "ah_main_exactly_one": 2,
+      "ou_main_exactly_one": 2,
+      "both_main_exactly_one": 2,
+      "strict_snapshots": 2,
+      "reason_counts": {
+        "OK": 2
+      }
+    },
+    {
+      "league": "Croatia · HNL",
+      "fixtures": 2,
+      "bookmaker_active": 2,
+      "ah_main_exactly_one": 2,
+      "ou_main_exactly_one": 2,
+      "both_main_exactly_one": 2,
+      "strict_snapshots": 2,
+      "reason_counts": {
+        "OK": 2
+      }
+    },
+    {
+      "league": "Croatia · Prva NL",
+      "fixtures": 1,
+      "bookmaker_active": 1,
+      "ah_main_exactly_one": 1,
+      "ou_main_exactly_one": 1,
+      "both_main_exactly_one": 1,
+      "strict_snapshots": 1,
+      "reason_counts": {
+        "OK": 1
+      }
+    },
+    {
+      "league": "Cyprus · Cypriot First Division",
+      "fixtures": 2,
+      "bookmaker_active": 2,
+      "ah_main_exactly_one": 2,
+      "ou_main_exactly_one": 2,
+      "both_main_exactly_one": 2,
+      "strict_snapshots": 2,
+      "reason_counts": {
+        "OK": 2
+      }
+    },
+    {
+      "league": "Czechia · Czech First League",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
+      "reason_counts": {
+        "OK": 3
+      }
+    },
+    {
+      "league": "Denmark · Danish 1st Division",
+      "fixtures": 2,
+      "bookmaker_active": 2,
+      "ah_main_exactly_one": 2,
+      "ou_main_exactly_one": 2,
+      "both_main_exactly_one": 2,
+      "strict_snapshots": 2,
+      "reason_counts": {
+        "OK": 2
+      }
+    },
+    {
+      "league": "Denmark · Danish Superliga",
       "fixtures": 4,
       "bookmaker_active": 4,
       "ah_main_exactly_one": 4,
@@ -2073,7 +2479,7 @@
       }
     },
     {
-      "league": "France · Ligue 2",
+      "league": "England · Championship",
       "fixtures": 1,
       "bookmaker_active": 1,
       "ah_main_exactly_one": 1,
@@ -2082,42 +2488,104 @@
       "strict_snapshots": 1,
       "reason_counts": {
         "OK": 1
+      }
+    },
+    {
+      "league": "England · FA Cup",
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 1,
+      "reason_counts": {
+        "MASTER_CLUB_UNMAPPED": 3,
+        "OK": 1
+      }
+    },
+    {
+      "league": "England · Premier League",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
+      "reason_counts": {
+        "OK": 3
+      }
+    },
+    {
+      "league": "France · Ligue 1",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
+      "reason_counts": {
+        "OK": 3
       }
     },
     {
       "league": "Germany · 2. Bundesliga",
-      "fixtures": 1,
-      "bookmaker_active": 1,
-      "ah_main_exactly_one": 1,
-      "ou_main_exactly_one": 1,
-      "both_main_exactly_one": 1,
-      "strict_snapshots": 1,
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
       "reason_counts": {
-        "OK": 1
+        "OK": 3
       }
     },
     {
       "league": "Germany · Bundesliga",
-      "fixtures": 1,
-      "bookmaker_active": 1,
-      "ah_main_exactly_one": 1,
+      "fixtures": 2,
+      "bookmaker_active": 2,
+      "ah_main_exactly_one": 2,
       "ou_main_exactly_one": 1,
       "both_main_exactly_one": 1,
       "strict_snapshots": 1,
       "reason_counts": {
+        "AMBIGUOUS_OR_MISSING_MAIN_OU": 1,
         "OK": 1
       }
     },
     {
-      "league": "Hungary · Nemzeti Bajnoksag I",
-      "fixtures": 1,
-      "bookmaker_active": 1,
-      "ah_main_exactly_one": 1,
-      "ou_main_exactly_one": 1,
-      "both_main_exactly_one": 1,
-      "strict_snapshots": 1,
+      "league": "Greece · Super League Greece",
+      "fixtures": 5,
+      "bookmaker_active": 5,
+      "ah_main_exactly_one": 5,
+      "ou_main_exactly_one": 5,
+      "both_main_exactly_one": 5,
+      "strict_snapshots": 5,
       "reason_counts": {
-        "OK": 1
+        "OK": 5
+      }
+    },
+    {
+      "league": "Greece · Super League Greece 2",
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 4,
+      "reason_counts": {
+        "OK": 4
+      }
+    },
+    {
+      "league": "Hungary · Nemzeti Bajnoksag I",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
+      "reason_counts": {
+        "OK": 3
       }
     },
     {
@@ -2134,30 +2602,54 @@
     },
     {
       "league": "Italy · Serie A",
-      "fixtures": 1,
-      "bookmaker_active": 1,
-      "ah_main_exactly_one": 1,
-      "ou_main_exactly_one": 1,
-      "both_main_exactly_one": 1,
-      "strict_snapshots": 1,
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 4,
       "reason_counts": {
-        "OK": 1
+        "OK": 4
       }
     },
     {
       "league": "Italy · Serie B",
-      "fixtures": 1,
-      "bookmaker_active": 1,
-      "ah_main_exactly_one": 1,
-      "ou_main_exactly_one": 1,
-      "both_main_exactly_one": 1,
-      "strict_snapshots": 1,
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 4,
       "reason_counts": {
-        "OK": 1
+        "OK": 4
       }
     },
     {
-      "league": "Netherlands · Eredivisie",
+      "league": "Kosovo · Football Superleague of Kosovo",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 0,
+      "reason_counts": {
+        "AMBIGUOUS_OR_MISSING_1X2": 3
+      }
+    },
+    {
+      "league": "Luxembourg · Luxembourg National Division",
+      "fixtures": 8,
+      "bookmaker_active": 8,
+      "ah_main_exactly_one": 8,
+      "ou_main_exactly_one": 8,
+      "both_main_exactly_one": 8,
+      "strict_snapshots": 8,
+      "reason_counts": {
+        "OK": 8
+      }
+    },
+    {
+      "league": "Malta · Maltese Premier League",
       "fixtures": 3,
       "bookmaker_active": 3,
       "ah_main_exactly_one": 3,
@@ -2169,7 +2661,7 @@
       }
     },
     {
-      "league": "Northern Ireland · NIFL Premiership",
+      "league": "Montenegro · Montenegrin First League",
       "fixtures": 1,
       "bookmaker_active": 1,
       "ah_main_exactly_one": 1,
@@ -2178,10 +2670,106 @@
       "strict_snapshots": 1,
       "reason_counts": {
         "OK": 1
+      }
+    },
+    {
+      "league": "Netherlands · Eerste Divisie",
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 4,
+      "reason_counts": {
+        "OK": 4
+      }
+    },
+    {
+      "league": "Netherlands · Eredivisie",
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 4,
+      "reason_counts": {
+        "OK": 4
+      }
+    },
+    {
+      "league": "North Macedonia · Macedonian First Football League",
+      "fixtures": 1,
+      "bookmaker_active": 1,
+      "ah_main_exactly_one": 1,
+      "ou_main_exactly_one": 1,
+      "both_main_exactly_one": 1,
+      "strict_snapshots": 1,
+      "reason_counts": {
+        "OK": 1
+      }
+    },
+    {
+      "league": "Norway · Eliteserien",
+      "fixtures": 6,
+      "bookmaker_active": 6,
+      "ah_main_exactly_one": 6,
+      "ou_main_exactly_one": 6,
+      "both_main_exactly_one": 6,
+      "strict_snapshots": 6,
+      "reason_counts": {
+        "OK": 6
       }
     },
     {
       "league": "Poland · Ekstraklasa",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
+      "reason_counts": {
+        "OK": 3
+      }
+    },
+    {
+      "league": "Portugal · Liga Portugal 2",
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 4,
+      "reason_counts": {
+        "OK": 4
+      }
+    },
+    {
+      "league": "Portugal · Primeira Liga",
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 4,
+      "reason_counts": {
+        "OK": 4
+      }
+    },
+    {
+      "league": "Romania · Liga I",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
+      "reason_counts": {
+        "OK": 3
+      }
+    },
+    {
+      "league": "Romania · Liga II",
       "fixtures": 1,
       "bookmaker_active": 1,
       "ah_main_exactly_one": 1,
@@ -2193,7 +2781,45 @@
       }
     },
     {
-      "league": "Portugal · Primeira Liga",
+      "league": "San Marino · Campionato Sammarinese di Calcio",
+      "fixtures": 5,
+      "bookmaker_active": 5,
+      "ah_main_exactly_one": 5,
+      "ou_main_exactly_one": 5,
+      "both_main_exactly_one": 5,
+      "strict_snapshots": 4,
+      "reason_counts": {
+        "AMBIGUOUS_OR_MISSING_1X2": 1,
+        "OK": 4
+      }
+    },
+    {
+      "league": "Serbia · Serbian First League",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
+      "reason_counts": {
+        "OK": 3
+      }
+    },
+    {
+      "league": "Serbia · Serbian SuperLiga",
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
+      "reason_counts": {
+        "NOT_PREMATCH_WITH_ODDS": 1,
+        "OK": 3
+      }
+    },
+    {
+      "league": "Slovakia · Slovak Super Liga",
       "fixtures": 2,
       "bookmaker_active": 2,
       "ah_main_exactly_one": 2,
@@ -2205,31 +2831,55 @@
       }
     },
     {
-      "league": "Romania · Liga I",
-      "fixtures": 1,
-      "bookmaker_active": 1,
-      "ah_main_exactly_one": 1,
-      "ou_main_exactly_one": 1,
-      "both_main_exactly_one": 1,
-      "strict_snapshots": 1,
+      "league": "Slovenia · Slovenian PrvaLiga",
+      "fixtures": 2,
+      "bookmaker_active": 2,
+      "ah_main_exactly_one": 2,
+      "ou_main_exactly_one": 2,
+      "both_main_exactly_one": 2,
+      "strict_snapshots": 2,
       "reason_counts": {
-        "OK": 1
-      }
-    },
-    {
-      "league": "Scotland · Scottish Premiership",
-      "fixtures": 1,
-      "bookmaker_active": 1,
-      "ah_main_exactly_one": 1,
-      "ou_main_exactly_one": 1,
-      "both_main_exactly_one": 1,
-      "strict_snapshots": 1,
-      "reason_counts": {
-        "OK": 1
+        "OK": 2
       }
     },
     {
       "league": "Spain · LaLiga",
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 4,
+      "reason_counts": {
+        "OK": 4
+      }
+    },
+    {
+      "league": "Spain · LaLiga 2",
+      "fixtures": 5,
+      "bookmaker_active": 5,
+      "ah_main_exactly_one": 5,
+      "ou_main_exactly_one": 5,
+      "both_main_exactly_one": 5,
+      "strict_snapshots": 5,
+      "reason_counts": {
+        "OK": 5
+      }
+    },
+    {
+      "league": "Sweden · Allsvenskan",
+      "fixtures": 1,
+      "bookmaker_active": 1,
+      "ah_main_exactly_one": 1,
+      "ou_main_exactly_one": 1,
+      "both_main_exactly_one": 1,
+      "strict_snapshots": 1,
+      "reason_counts": {
+        "OK": 1
+      }
+    },
+    {
+      "league": "Switzerland · Swiss Challenge League",
       "fixtures": 2,
       "bookmaker_active": 2,
       "ah_main_exactly_one": 2,
@@ -2242,19 +2892,43 @@
       }
     },
     {
-      "league": "Spain · LaLiga 2",
-      "fixtures": 2,
-      "bookmaker_active": 2,
-      "ah_main_exactly_one": 2,
-      "ou_main_exactly_one": 2,
-      "both_main_exactly_one": 2,
-      "strict_snapshots": 2,
+      "league": "Switzerland · Swiss Super League",
+      "fixtures": 3,
+      "bookmaker_active": 3,
+      "ah_main_exactly_one": 3,
+      "ou_main_exactly_one": 3,
+      "both_main_exactly_one": 3,
+      "strict_snapshots": 3,
       "reason_counts": {
-        "OK": 2
+        "OK": 3
       }
     },
     {
-      "league": "Switzerland · Swiss Super League",
+      "league": "Turkey · Super Lig",
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 4,
+      "reason_counts": {
+        "OK": 4
+      }
+    },
+    {
+      "league": "Turkey · TFF 1 Lig",
+      "fixtures": 4,
+      "bookmaker_active": 4,
+      "ah_main_exactly_one": 4,
+      "ou_main_exactly_one": 4,
+      "both_main_exactly_one": 4,
+      "strict_snapshots": 4,
+      "reason_counts": {
+        "OK": 4
+      }
+    },
+    {
+      "league": "Ukraine · Ukrainian First League",
       "fixtures": 1,
       "bookmaker_active": 1,
       "ah_main_exactly_one": 1,
@@ -2266,24 +2940,23 @@
       }
     },
     {
-      "league": "Wales · Cymru Premier",
-      "fixtures": 5,
-      "bookmaker_active": 5,
-      "ah_main_exactly_one": 5,
-      "ou_main_exactly_one": 5,
-      "both_main_exactly_one": 5,
-      "strict_snapshots": 5,
+      "league": "Ukraine · Ukrainian Premier League",
+      "fixtures": 2,
+      "bookmaker_active": 2,
+      "ah_main_exactly_one": 2,
+      "ou_main_exactly_one": 2,
+      "both_main_exactly_one": 2,
+      "strict_snapshots": 2,
       "reason_counts": {
-        "OK": 5
+        "OK": 2
       }
     }
   ],
   "competition_reason_counts": {
-    "KICKOFF_PASSED_OR_NOT_PREMATCH": 36,
-    "NO_SCHEDULE_EVIDENCE": 34,
-    "OBSERVED": 20,
-    "NO_MARKET_RESPONSE": 1,
-    "UNMAPPED": 1
+    "OBSERVED": 51,
+    "NO_MATCHES": 38,
+    "NO_MARKET": 1,
+    "NO_MARKET_RESPONSE": 2
   },
   "additional_market_requests_required": 0
 }
