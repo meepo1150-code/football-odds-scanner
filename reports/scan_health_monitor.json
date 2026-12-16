@@ -1,16 +1,51 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T03:29:36.852475+00:00",
+  "generated_at": "2026-12-16T18:40:14.139926+00:00",
   "football_day": "2026-12-16",
-  "status": "WARNING",
+  "status": "FAIL",
   "issues": [
+    "SCAN_MISSING",
     "FT_DELAY",
     "FT_IDENTITY_CONFLICT",
     "UNMATCHED_IDENTITY_CANDIDATES",
     "LATEST_SCAN_WARNING"
   ],
-  "scan_missing_count": 0,
-  "scan_missing": [],
+  "scan_missing_count": 3,
+  "scan_missing": [
+    {
+      "target_time": "2026-12-16T18:00:00+07:00",
+      "state": "MISSED",
+      "provider": null,
+      "observed_at": null,
+      "lag_minutes": null,
+      "valid_snapshot_count": 0,
+      "canonical_fixture_count": 0,
+      "observation_timing": "MISSED",
+      "recovered": false
+    },
+    {
+      "target_time": "2026-12-16T21:00:00+07:00",
+      "state": "MISSED",
+      "provider": null,
+      "observed_at": null,
+      "lag_minutes": null,
+      "valid_snapshot_count": 0,
+      "canonical_fixture_count": 0,
+      "observation_timing": "MISSED",
+      "recovered": false
+    },
+    {
+      "target_time": "2026-12-17T00:00:00+07:00",
+      "state": "PARTIAL",
+      "provider": "oddspapi",
+      "observed_at": "2026-12-17T00:01:07.681297+07:00",
+      "lag_minutes": 1.13,
+      "valid_snapshot_count": 9,
+      "canonical_fixture_count": 9,
+      "observation_timing": "ON_TIME",
+      "recovered": false
+    }
+  ],
   "ft_delay_count": 114,
   "ft_delay": [
     {
@@ -1754,46 +1789,46 @@
   "canonical_slots": [
     {
       "target_time": "2026-12-16T15:00:00+07:00",
-      "state": "UPCOMING",
-      "provider": null,
-      "observed_at": null,
-      "lag_minutes": null,
-      "valid_snapshot_count": 0,
-      "canonical_fixture_count": 0,
-      "observation_timing": "UPCOMING",
+      "state": "OBSERVED",
+      "provider": "oddspapi",
+      "observed_at": "2026-12-16T15:00:51.501363+07:00",
+      "lag_minutes": 0.86,
+      "valid_snapshot_count": 10,
+      "canonical_fixture_count": 10,
+      "observation_timing": "ON_TIME",
       "recovered": false
     },
     {
       "target_time": "2026-12-16T18:00:00+07:00",
-      "state": "UPCOMING",
+      "state": "MISSED",
       "provider": null,
       "observed_at": null,
       "lag_minutes": null,
       "valid_snapshot_count": 0,
       "canonical_fixture_count": 0,
-      "observation_timing": "UPCOMING",
+      "observation_timing": "MISSED",
       "recovered": false
     },
     {
       "target_time": "2026-12-16T21:00:00+07:00",
-      "state": "UPCOMING",
+      "state": "MISSED",
       "provider": null,
       "observed_at": null,
       "lag_minutes": null,
       "valid_snapshot_count": 0,
       "canonical_fixture_count": 0,
-      "observation_timing": "UPCOMING",
+      "observation_timing": "MISSED",
       "recovered": false
     },
     {
       "target_time": "2026-12-17T00:00:00+07:00",
-      "state": "UPCOMING",
-      "provider": null,
-      "observed_at": null,
-      "lag_minutes": null,
-      "valid_snapshot_count": 0,
-      "canonical_fixture_count": 0,
-      "observation_timing": "UPCOMING",
+      "state": "PARTIAL",
+      "provider": "oddspapi",
+      "observed_at": "2026-12-17T00:01:07.681297+07:00",
+      "lag_minutes": 1.13,
+      "valid_snapshot_count": 9,
+      "canonical_fixture_count": 9,
+      "observation_timing": "ON_TIME",
       "recovered": false
     }
   ],
@@ -1801,12 +1836,12 @@
   "raw_deleted": 0,
   "approved_unresolved_fixtures_retained": true,
   "next_slot_readiness": {
-    "target_at": "2026-12-16T15:00:00+07:00",
-    "football_day": "2026-12-16",
+    "target_at": "2026-12-17T15:00:00+07:00",
+    "football_day": "2026-12-17",
     "status": "UNVERIFIED_OR_CAPACITY_BLOCKED",
     "fixture_set_size": null,
     "remaining_prematch_at_target": 0,
-    "prematch_forecast_at": "2026-12-16T15:03:00+07:00",
+    "prematch_forecast_at": "2026-12-17T15:03:00+07:00",
     "unconfirmed_grants": [],
     "blocked_reasons": [
       "FIXED_COHORT_UNAVAILABLE"
@@ -1814,33 +1849,33 @@
     "pending_fixture_ids": [],
     "required_market_requests": 0,
     "allocated_tournament_ids": [],
-    "quota_utc_day": "2026-12-16",
+    "quota_utc_day": "2026-12-17",
     "research_usage": {
-      "day": 0,
-      "month": 1200
+      "day": 80,
+      "month": 1280
     },
-    "account_remaining_estimate": 120,
-    "account_observed_before": "2026-12-15T17:00:52.780123+00:00",
+    "account_remaining_estimate": 108,
+    "account_observed_before": "2026-12-16T17:00:59.233421+00:00",
     "account_estimate_limitation": "OTHER_ACCOUNT_CONSUMERS_AFTER_OBSERVATION_NOT_MEASURED; RECHECK_UNMETERED_ACCOUNT_AT_COLLECTION",
     "fixture_set_policy": null,
     "schedule_response_id": null,
     "budget": {
       "request_budget_policy": "RESEARCH_6_PER_UTC_DAY_180_PER_UTC_MONTH",
       "research_requests_used_today": 0,
-      "research_requests_used_month": 1200,
+      "research_requests_used_month": 1280,
       "research_daily_limit": 6,
       "research_monthly_limit": 180,
       "research_run_limit": 1,
-      "quota_utc_day": "2026-12-16",
+      "quota_utc_day": "2026-12-17",
       "canonical_slots_in_football_day": 4,
       "future_utc_slots": [
-        "2026-12-16T11:00:00+00:00",
-        "2026-12-16T14:00:00+00:00",
-        "2026-12-16T17:00:00+00:00"
+        "2026-12-17T11:00:00+00:00",
+        "2026-12-17T14:00:00+00:00",
+        "2026-12-17T17:00:00+00:00"
       ],
       "future_utc_requests_reserved": 3,
       "current_canonical_requests_reserved": 0,
-      "future_month_requests_reserved": 75,
+      "future_month_requests_reserved": 70,
       "canonical_request_reservation": "UTC_FUTURE_SLOTS_PLUS_DISCOVERY; MANUAL_AND_RECOVERY_YIELD; FAILED_ATTEMPTS_COUNT",
       "budget_scope": "ODDSPAPI_RESEARCH_COLLECTOR_ONLY",
       "coverage_mode": "MASTER_SCHEDULE_PRIORITIZED",
