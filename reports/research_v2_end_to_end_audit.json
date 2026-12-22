@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T17:35:45.831883+00:00",
+  "generated_at": "2026-12-22T15:34:46.756461+00:00",
   "research_only": true,
   "raw_deleted": 0,
-  "settled_fixtures": 6051,
+  "settled_fixtures": 6063,
   "movement_classification_counts": {
-    "SINGLE_OBSERVATION": 1095,
-    "AH_LINE_UNCHANGED__PRICE_DOWN": 1592,
-    "AH_LINE_UNCHANGED__PRICE_UP": 1478,
-    "AH_LINE_UNCHANGED__PRICE_FLAT": 588,
-    "AH_FAVORITE_LINE_STRONGER__PRICE_UP": 574,
-    "AH_FAVORITE_LINE_STRONGER__PRICE_DOWN": 57,
+    "SINGLE_OBSERVATION": 1096,
+    "AH_LINE_UNCHANGED__PRICE_DOWN": 1597,
+    "AH_LINE_UNCHANGED__PRICE_UP": 1481,
+    "AH_LINE_UNCHANGED__PRICE_FLAT": 589,
+    "AH_FAVORITE_LINE_STRONGER__PRICE_UP": 575,
+    "AH_FAVORITE_LINE_STRONGER__PRICE_DOWN": 58,
     "FAVORITE_SWITCH": 149,
     "AH_FAVORITE_LINE_WEAKER__PRICE_DOWN": 409,
     "AH_FAVORITE_LINE_WEAKER__PRICE_UP": 31,
@@ -23,48 +23,48 @@
     "evaluation": "RETROSPECTIVE_VIEWED_DATA_CHRONOLOGICAL_WALK_FORWARD_BY_FOOTBALL_DAY",
     "untouched_holdout": false,
     "promotion_allowed": false,
-    "unique_eligible_fixtures": 4892,
-    "unique_evaluated_fixtures": 4423,
+    "unique_eligible_fixtures": 4903,
+    "unique_evaluated_fixtures": 4433,
     "metric": "BASELINE_MSE_MINUS_MOVEMENT_MSE; POSITIVE_IS_BETTER",
-    "mean_squared_error_improvement": -0.012848321878185794,
+    "mean_squared_error_improvement": -0.012969089525488593,
     "improvement_bootstrap95": [
-      -0.018424,
-      -0.007439
+      -0.018443,
+      -0.00767
     ],
     "baseline": "MARKET_SIDE + AH_LINE + PRICE_BUCKET; TRAIN_MIN_5; PRIOR_DAYS_MIN_20",
     "movement_model": "SAME_BASELINE + MOVEMENT; SHRINKAGE_10_BASELINE_OBSERVATIONS",
     "multiple_testing_policy": "ONE_PREDEFINED_INCREMENTAL_COMPARISON; SUBGROUPS_DESCRIPTIVE_ONLY; NO_PROMOTION_OR_EDGE_CLAIMS; NEW_UNVIEWED_PERIOD_REQUIRED",
     "observation_gap_minutes": {
-      "n": 4892,
+      "n": 4903,
       "min": 0.713,
       "median": 360.009,
       "max": 717.217
     },
     "first_minutes_before_kickoff": {
-      "n": 4892,
+      "n": 4903,
       "min": 43.721,
-      "median": 478.71,
+      "median": 478.75,
       "max": 940.905
     },
     "last_minutes_before_kickoff": {
-      "n": 4892,
+      "n": 4903,
       "min": 0.501,
-      "median": 118.812,
+      "median": 118.814,
       "max": 577.827
     },
     "descriptive_families": [
       {
         "movement": "AH_FAVORITE_LINE_STRONGER__PRICE_DOWN",
-        "unique_fixture_n": 57,
-        "roi_pct": -24.424,
+        "unique_fixture_n": 58,
+        "roi_pct": -23.278,
         "profit_mean_bootstrap95": [
-          -0.467263,
-          -0.020667
+          -0.457983,
+          -0.011603
         ],
         "settlements": {
           "FULL_WIN": 20,
           "FULL_LOSS": 32,
-          "HALF_WIN": 2,
+          "HALF_WIN": 3,
           "PUSH": 2,
           "HALF_LOSS": 1
         }
@@ -84,15 +84,15 @@
       },
       {
         "movement": "AH_FAVORITE_LINE_STRONGER__PRICE_UP",
-        "unique_fixture_n": 574,
-        "roi_pct": -4.063,
+        "unique_fixture_n": 575,
+        "roi_pct": -4.23,
         "profit_mean_bootstrap95": [
-          -0.110865,
-          0.035738
+          -0.112612,
+          0.032183
         ],
         "settlements": {
           "FULL_WIN": 223,
-          "FULL_LOSS": 239,
+          "FULL_LOSS": 240,
           "HALF_LOSS": 48,
           "PUSH": 37,
           "HALF_WIN": 27
@@ -147,30 +147,30 @@
       },
       {
         "movement": "AH_LINE_UNCHANGED__PRICE_DOWN",
-        "unique_fixture_n": 1592,
-        "roi_pct": -2.597,
+        "unique_fixture_n": 1597,
+        "roi_pct": -2.449,
         "profit_mean_bootstrap95": [
-          -0.067967,
-          0.016461
+          -0.066841,
+          0.019731
         ],
         "settlements": {
-          "FULL_WIN": 664,
-          "PUSH": 98,
+          "FULL_WIN": 667,
+          "PUSH": 99,
           "FULL_LOSS": 608,
           "HALF_WIN": 76,
-          "HALF_LOSS": 146
+          "HALF_LOSS": 147
         }
       },
       {
         "movement": "AH_LINE_UNCHANGED__PRICE_FLAT",
-        "unique_fixture_n": 588,
-        "roi_pct": -4.789,
+        "unique_fixture_n": 589,
+        "roi_pct": -4.951,
         "profit_mean_bootstrap95": [
-          -0.118806,
-          0.022
+          -0.118562,
+          0.018281
         ],
         "settlements": {
-          "FULL_LOSS": 226,
+          "FULL_LOSS": 227,
           "FULL_WIN": 239,
           "HALF_LOSS": 63,
           "HALF_WIN": 22,
@@ -179,14 +179,14 @@
       },
       {
         "movement": "AH_LINE_UNCHANGED__PRICE_UP",
-        "unique_fixture_n": 1478,
-        "roi_pct": -2.108,
+        "unique_fixture_n": 1481,
+        "roi_pct": -2.307,
         "profit_mean_bootstrap95": [
-          -0.067262,
-          0.02331
+          -0.070649,
+          0.022392
         ],
         "settlements": {
-          "FULL_LOSS": 576,
+          "FULL_LOSS": 579,
           "HALF_LOSS": 148,
           "FULL_WIN": 627,
           "HALF_WIN": 42,
@@ -44439,6 +44439,106 @@
         "movement_return_prediction": -0.00013380551545903797,
         "realized_profit_units": -1.0,
         "squared_error_improvement": -0.013382708742005978
+      },
+      {
+        "fixture_id": "id1000002077795022",
+        "football_day": "2026-12-21",
+        "baseline_train_n": 100,
+        "movement_train_n": 54,
+        "baseline_return_prediction": -0.01663991869918699,
+        "movement_return_prediction": -0.03138111026422764,
+        "realized_profit_units": 0.0,
+        "squared_error_improvement": -0.0007078871871000602
+      },
+      {
+        "fixture_id": "id1000005272723394",
+        "football_day": "2026-12-21",
+        "baseline_train_n": 105,
+        "movement_train_n": 30,
+        "baseline_return_prediction": -0.08498215441516413,
+        "movement_return_prediction": 0.013679461396208981,
+        "realized_profit_units": -1.0,
+        "squared_error_improvement": -0.19028839271779374
+      },
+      {
+        "fixture_id": "id1000009872736000",
+        "football_day": "2026-12-21",
+        "baseline_train_n": 171,
+        "movement_train_n": 33,
+        "baseline_return_prediction": -0.023514619883040964,
+        "movement_return_prediction": -0.017328981368149088,
+        "realized_profit_units": 1.0,
+        "squared_error_improvement": 0.012623920782770082
+      },
+      {
+        "fixture_id": "id1000017173160548",
+        "football_day": "2026-12-21",
+        "baseline_train_n": 51,
+        "movement_train_n": 4,
+        "baseline_return_prediction": -0.0786078431372549,
+        "movement_return_prediction": -0.13407703081232492,
+        "realized_profit_units": -1.0,
+        "squared_error_improvement": 0.09914091816138226
+      },
+      {
+        "fixture_id": "id1000072776408948",
+        "football_day": "2026-12-21",
+        "baseline_train_n": 15,
+        "movement_train_n": 4,
+        "baseline_return_prediction": -0.24933333333333332,
+        "movement_return_prediction": -0.3223809523809524,
+        "realized_profit_units": -1.0,
+        "squared_error_improvement": 0.10433287074829944
+      },
+      {
+        "fixture_id": "id1000072776408980",
+        "football_day": "2026-12-21",
+        "baseline_train_n": 121,
+        "movement_train_n": 42,
+        "baseline_return_prediction": -0.00523967015866206,
+        "movement_return_prediction": -0.09750953462857154,
+        "realized_profit_units": -1.0,
+        "squared_error_improvement": 0.17505907373970975
+      },
+      {
+        "fixture_id": "id1000072776408982",
+        "football_day": "2026-12-21",
+        "baseline_train_n": 91,
+        "movement_train_n": 36,
+        "baseline_return_prediction": -0.043494505494505495,
+        "movement_return_prediction": -0.2677596751075012,
+        "realized_profit_units": 0.8620000000000001,
+        "squared_error_improvement": -0.4564366240182678
+      },
+      {
+        "fixture_id": "id1000026672225496",
+        "football_day": "2026-12-21",
+        "baseline_train_n": 91,
+        "movement_train_n": 36,
+        "baseline_return_prediction": -0.043494505494505495,
+        "movement_return_prediction": -0.2677596751075012,
+        "realized_profit_units": 0.877,
+        "squared_error_improvement": -0.4631645791066572
+      },
+      {
+        "fixture_id": "id1000001772221504",
+        "football_day": "2026-12-21",
+        "baseline_train_n": 8,
+        "movement_train_n": 0,
+        "baseline_return_prediction": -0.2025,
+        "movement_return_prediction": -0.20250000000000004,
+        "realized_profit_units": -1.0,
+        "squared_error_improvement": 0.0
+      },
+      {
+        "fixture_id": "id1000023872531080",
+        "football_day": "2026-12-21",
+        "baseline_train_n": 31,
+        "movement_train_n": 12,
+        "baseline_return_prediction": 0.26464516129032256,
+        "movement_return_prediction": 0.22738416422287389,
+        "realized_profit_units": -0.5,
+        "squared_error_improvement": 0.05559450032249458
       }
     ],
     "limitations": [
@@ -44450,10 +44550,10 @@
     ]
   },
   "ft_triage_counts": {
-    "ACTIVE_OVERDUE": 50,
+    "ACTIVE_OVERDUE": 52,
     "POSTPONED": 1,
-    "FUTURE_OR_RECENT": 14,
     "RETIRED_UNRESOLVED": 70,
+    "FUTURE_OR_RECENT": 5,
     "IDENTITY_CONFLICT": 8
   },
   "ft_triage_groups": [
@@ -44567,7 +44667,7 @@
       "country": "Romania",
       "canonical_competition_id": "ROU-0001",
       "league": "Liga I",
-      "n": 7
+      "n": 8
     },
     {
       "lifecycle": "ACTIVE_OVERDUE",
@@ -44607,7 +44707,7 @@
       "country": "Spain",
       "canonical_competition_id": "ESP-0002",
       "league": "LaLiga 2",
-      "n": 10
+      "n": 11
     },
     {
       "lifecycle": "ACTIVE_OVERDUE",
@@ -44628,41 +44728,9 @@
     {
       "lifecycle": "FUTURE_OR_RECENT",
       "provider": "oddspapi",
-      "country": "Cyprus",
-      "canonical_competition_id": "CYP-0001",
-      "league": "Cypriot First Division",
-      "n": 1
-    },
-    {
-      "lifecycle": "FUTURE_OR_RECENT",
-      "provider": "oddspapi",
       "country": "England",
-      "canonical_competition_id": "ENG-0001",
-      "league": "Premier League",
-      "n": 1
-    },
-    {
-      "lifecycle": "FUTURE_OR_RECENT",
-      "provider": "oddspapi",
-      "country": "Israel",
-      "canonical_competition_id": "ISR-0001",
-      "league": "Israeli Premier League",
-      "n": 1
-    },
-    {
-      "lifecycle": "FUTURE_OR_RECENT",
-      "provider": "oddspapi",
-      "country": "Israel",
-      "canonical_competition_id": "ISR-0002",
-      "league": "Liga Leumit",
-      "n": 3
-    },
-    {
-      "lifecycle": "FUTURE_OR_RECENT",
-      "provider": "oddspapi",
-      "country": "Norway",
-      "canonical_competition_id": "NOR-0001",
-      "league": "Eliteserien",
+      "canonical_competition_id": "ENG-0003",
+      "league": "League One",
       "n": 1
     },
     {
@@ -44676,41 +44744,17 @@
     {
       "lifecycle": "FUTURE_OR_RECENT",
       "provider": "oddspapi",
-      "country": "Romania",
-      "canonical_competition_id": "ROU-0001",
-      "league": "Liga I",
+      "country": "Portugal",
+      "canonical_competition_id": "PRT-0002",
+      "league": "Liga Portugal 2",
       "n": 1
     },
     {
       "lifecycle": "FUTURE_OR_RECENT",
       "provider": "oddspapi",
-      "country": "Spain",
-      "canonical_competition_id": "ESP-0001",
-      "league": "LaLiga",
-      "n": 1
-    },
-    {
-      "lifecycle": "FUTURE_OR_RECENT",
-      "provider": "oddspapi",
-      "country": "Spain",
-      "canonical_competition_id": "ESP-0002",
-      "league": "LaLiga 2",
-      "n": 1
-    },
-    {
-      "lifecycle": "FUTURE_OR_RECENT",
-      "provider": "oddspapi",
-      "country": "Turkey",
-      "canonical_competition_id": "TUR-0001",
-      "league": "Super Lig",
-      "n": 1
-    },
-    {
-      "lifecycle": "FUTURE_OR_RECENT",
-      "provider": "oddspapi",
-      "country": "Turkey",
-      "canonical_competition_id": "TUR-0002",
-      "league": "TFF 1 Lig",
+      "country": "Wales",
+      "canonical_competition_id": "WAL-0001",
+      "league": "Cymru Premier",
       "n": 1
     },
     {
@@ -45103,24 +45147,6 @@
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
     },
     {
-      "fixture_id": "id1000000872478788",
-      "provider": "oddspapi",
-      "football_day": "2026-12-21",
-      "league": "LaLiga",
-      "kickoff": "2026-12-21T20:00:00+00:00",
-      "home": "Athletic Bilbao",
-      "away": "Real Betis Seville",
-      "status": "MISSING_FT",
-      "country": "Spain",
-      "canonical_competition_id": "ESP-0001",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false,
-      "lifecycle": "FUTURE_OR_RECENT",
-      "exclusion_reason": null,
-      "identity_status": "EXACT_MASTER_COMPETITION",
-      "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
-    },
-    {
       "fixture_id": "id1000000972302180",
       "provider": "oddspapi",
       "football_day": "2026-10-23",
@@ -45229,24 +45255,6 @@
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
     },
     {
-      "fixture_id": "id1000001772221504",
-      "provider": "oddspapi",
-      "football_day": "2026-12-21",
-      "league": "Premier League",
-      "kickoff": "2026-12-21T20:00:00+00:00",
-      "home": "Chelsea FC",
-      "away": "Aston Villa",
-      "status": "MISSING_FT",
-      "country": "England",
-      "canonical_competition_id": "ENG-0001",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false,
-      "lifecycle": "FUTURE_OR_RECENT",
-      "exclusion_reason": null,
-      "identity_status": "EXACT_MASTER_COMPETITION",
-      "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
-    },
-    {
       "fixture_id": "id1000001872340030",
       "provider": "oddspapi",
       "football_day": "2026-11-07",
@@ -45283,16 +45291,16 @@
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
     },
     {
-      "fixture_id": "id1000002077795022",
+      "fixture_id": "id1000002477653766",
       "provider": "oddspapi",
-      "football_day": "2026-12-21",
-      "league": "Eliteserien",
-      "kickoff": "2026-12-21T17:00:00+00:00",
-      "home": "HamKam",
-      "away": "Kongsvinger IL Toppfotball",
+      "football_day": "2026-12-22",
+      "league": "League One",
+      "kickoff": "2026-12-22T19:45:00+00:00",
+      "home": "Mansfield Town",
+      "away": "Leyton Orient London",
       "status": "MISSING_FT",
-      "country": "Norway",
-      "canonical_competition_id": "NOR-0001",
+      "country": "England",
+      "canonical_competition_id": "ENG-0003",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false,
       "lifecycle": "FUTURE_OR_RECENT",
@@ -45571,24 +45579,6 @@
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
     },
     {
-      "fixture_id": "id1000005272723394",
-      "provider": "oddspapi",
-      "football_day": "2026-12-21",
-      "league": "Super Lig",
-      "kickoff": "2026-12-21T17:00:00+00:00",
-      "home": "Trabzonspor",
-      "away": "Kocaelispor",
-      "status": "MISSING_FT",
-      "country": "Turkey",
-      "canonical_competition_id": "TUR-0001",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false,
-      "lifecycle": "FUTURE_OR_RECENT",
-      "exclusion_reason": null,
-      "identity_status": "EXACT_MASTER_COMPETITION",
-      "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
-    },
-    {
       "fixture_id": "id1000005472477468",
       "provider": "oddspapi",
       "football_day": "2026-10-04",
@@ -45745,7 +45735,7 @@
       "canonical_competition_id": "ESP-0002",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false,
-      "lifecycle": "FUTURE_OR_RECENT",
+      "lifecycle": "ACTIVE_OVERDUE",
       "exclusion_reason": null,
       "identity_status": "EXACT_MASTER_COMPETITION",
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
@@ -45836,24 +45826,6 @@
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false,
       "lifecycle": "ACTIVE_OVERDUE",
-      "exclusion_reason": null,
-      "identity_status": "EXACT_MASTER_COMPETITION",
-      "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
-    },
-    {
-      "fixture_id": "id1000009872736000",
-      "provider": "oddspapi",
-      "football_day": "2026-12-21",
-      "league": "TFF 1 Lig",
-      "kickoff": "2026-12-21T17:00:00+00:00",
-      "home": "Manisa Futbol Kulubu",
-      "away": "Sariyer SK",
-      "status": "MISSING_FT",
-      "country": "Turkey",
-      "canonical_competition_id": "TUR-0002",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false,
-      "lifecycle": "FUTURE_OR_RECENT",
       "exclusion_reason": null,
       "identity_status": "EXACT_MASTER_COMPETITION",
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
@@ -46087,7 +46059,7 @@
       "canonical_competition_id": "ROU-0001",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false,
-      "lifecycle": "FUTURE_OR_RECENT",
+      "lifecycle": "ACTIVE_OVERDUE",
       "exclusion_reason": null,
       "identity_status": "EXACT_MASTER_COMPETITION",
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
@@ -46214,24 +46186,6 @@
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false,
       "lifecycle": "ACTIVE_OVERDUE",
-      "exclusion_reason": null,
-      "identity_status": "EXACT_MASTER_COMPETITION",
-      "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
-    },
-    {
-      "fixture_id": "id1000017173160548",
-      "provider": "oddspapi",
-      "football_day": "2026-12-21",
-      "league": "Cypriot First Division",
-      "kickoff": "2026-12-21T17:00:00+00:00",
-      "home": "Olympiakos Nicosia",
-      "away": "Pafos FC",
-      "status": "MISSING_FT",
-      "country": "Cyprus",
-      "canonical_competition_id": "CYP-0001",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false,
-      "lifecycle": "FUTURE_OR_RECENT",
       "exclusion_reason": null,
       "identity_status": "EXACT_MASTER_COMPETITION",
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
@@ -46885,13 +46839,13 @@
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
     },
     {
-      "fixture_id": "id1000023872531080",
+      "fixture_id": "id1000023872531078",
       "provider": "oddspapi",
-      "football_day": "2026-12-21",
+      "football_day": "2026-12-22",
       "league": "Primeira Liga",
-      "kickoff": "2026-12-21T20:45:00+00:00",
-      "home": "FC Famalicao",
-      "away": "FC Porto",
+      "kickoff": "2026-12-22T18:45:00+00:00",
+      "home": "SC Braga",
+      "away": "Academico de Viseu FC",
       "status": "MISSING_FT",
       "country": "Portugal",
       "canonical_competition_id": "PRT-0001",
@@ -46903,16 +46857,34 @@
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
     },
     {
-      "fixture_id": "id1000023872531084",
+      "fixture_id": "id1000023872531088",
       "provider": "oddspapi",
-      "football_day": "2026-12-21",
+      "football_day": "2026-12-22",
       "league": "Primeira Liga",
-      "kickoff": "2026-12-21T18:45:00+00:00",
-      "home": "Rio Ave FC",
-      "away": "SL Benfica",
+      "kickoff": "2026-12-22T20:45:00+00:00",
+      "home": "Sporting CP",
+      "away": "Estoril Praia",
       "status": "MISSING_FT",
       "country": "Portugal",
       "canonical_competition_id": "PRT-0001",
+      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
+      "retired_from_active_queue": false,
+      "lifecycle": "FUTURE_OR_RECENT",
+      "exclusion_reason": null,
+      "identity_status": "EXACT_MASTER_COMPETITION",
+      "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
+    },
+    {
+      "fixture_id": "id1000023972531744",
+      "provider": "oddspapi",
+      "football_day": "2026-12-22",
+      "league": "Liga Portugal 2",
+      "kickoff": "2026-12-22T18:00:00+00:00",
+      "home": "FC Porto B",
+      "away": "Sporting CP B",
+      "status": "MISSING_FT",
+      "country": "Portugal",
+      "canonical_competition_id": "PRT-0002",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false,
       "lifecycle": "FUTURE_OR_RECENT",
@@ -46993,16 +46965,16 @@
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
     },
     {
-      "fixture_id": "id1000026672225496",
+      "fixture_id": "id1000025477795348",
       "provider": "oddspapi",
-      "football_day": "2026-12-21",
-      "league": "Israeli Premier League",
-      "kickoff": "2026-12-21T18:30:00+00:00",
-      "home": "Maccabi Haifa FC",
-      "away": "Maccabi Tel Aviv FC",
+      "football_day": "2026-12-22",
+      "league": "Cymru Premier",
+      "kickoff": "2026-12-22T19:45:00+00:00",
+      "home": "Caernarfon Town FC",
+      "away": "Haverfordwest County AFC",
       "status": "MISSING_FT",
-      "country": "Israel",
-      "canonical_competition_id": "ISR-0001",
+      "country": "Wales",
+      "canonical_competition_id": "WAL-0001",
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false,
       "lifecycle": "FUTURE_OR_RECENT",
@@ -47384,60 +47356,6 @@
       "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
       "retired_from_active_queue": false,
       "lifecycle": "ACTIVE_OVERDUE",
-      "exclusion_reason": null,
-      "identity_status": "EXACT_MASTER_COMPETITION",
-      "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
-    },
-    {
-      "fixture_id": "id1000072776408948",
-      "provider": "oddspapi",
-      "football_day": "2026-12-21",
-      "league": "Liga Leumit",
-      "kickoff": "2026-12-21T17:00:00+00:00",
-      "home": "Maccabi Kabilio Jaffa",
-      "away": "MS Ashdod",
-      "status": "MISSING_FT",
-      "country": "Israel",
-      "canonical_competition_id": "ISR-0002",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false,
-      "lifecycle": "FUTURE_OR_RECENT",
-      "exclusion_reason": null,
-      "identity_status": "EXACT_MASTER_COMPETITION",
-      "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
-    },
-    {
-      "fixture_id": "id1000072776408980",
-      "provider": "oddspapi",
-      "football_day": "2026-12-21",
-      "league": "Liga Leumit",
-      "kickoff": "2026-12-21T17:00:00+00:00",
-      "home": "Ironi Modiin",
-      "away": "Hapoel Kfar Saba FC",
-      "status": "MISSING_FT",
-      "country": "Israel",
-      "canonical_competition_id": "ISR-0002",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false,
-      "lifecycle": "FUTURE_OR_RECENT",
-      "exclusion_reason": null,
-      "identity_status": "EXACT_MASTER_COMPETITION",
-      "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
-    },
-    {
-      "fixture_id": "id1000072776408982",
-      "provider": "oddspapi",
-      "football_day": "2026-12-21",
-      "league": "Liga Leumit",
-      "kickoff": "2026-12-21T17:00:00+00:00",
-      "home": "Hapoel Kfar Shalem FC",
-      "away": "Bnei Yehuda Tel Aviv FC",
-      "status": "MISSING_FT",
-      "country": "Israel",
-      "canonical_competition_id": "ISR-0002",
-      "required_identity": "EXACT_FIXTURE_OR_VERIFIED_TEAM_LEAGUE_KICKOFF",
-      "retired_from_active_queue": false,
-      "lifecycle": "FUTURE_OR_RECENT",
       "exclusion_reason": null,
       "identity_status": "EXACT_MASTER_COMPETITION",
       "policy": "OUTSIDE_MASTER_IS_NOT_USER_CANCELLED; GERMANY_3_LIGA_RETAINED"
