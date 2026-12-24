@@ -1,4 +1,4 @@
-"""Price-only O/U research. No result files, clock look-ahead, execution or promotion."""
+"""O/U research. Frozen historical model, no live results, execution or promotion."""
 from __future__ import annotations
 
 import json
@@ -15,7 +15,7 @@ from .research_v2_integrity import trusted_snapshot
 from .ou_market_model import projection
 
 VERSION = 'OU-P2'
-START = '2026-12-26'
+START = '2026-12-25'
 END = '2027-03-31'
 MAX_DAILY = 5
 PRIMARY = 'model'
@@ -163,7 +163,7 @@ def record_decisions(path, new, report):
     """Write a contemporaneous immutable paper receipt into the existing snapshot.
     Existing rows are read only. Missing receipts cannot become forward bets on rebuild.
     """
-    days = {r['football_day'] for r in new if START <= r['football_day'] <= END}
+    days = {r['football_day'] for r in new if START <= r['football_day']}
     if not days:
         return
     try:

@@ -143,9 +143,9 @@ def build(root=Path('.'), target=None):
         part = period(entry['football_day'])
         stamped = entry.get('ou_paper') == receipt(entry, sides, why, est)
         # Never reconstruct an unrecorded future tip retrospectively.
-        if part == 'closed' or (part == 'forward' and not stamped):
+        if part in ('monitor', 'forward') and not stamped:
             counts['unrecorded'] += 1
-            game['why'] = 'closed' if part == 'closed' else 'missing'
+            game['why'] = 'missing'
             continue
         if not conflict:
             game.update(why=why, decision=entry['observed_at'], signals=sides, estimates=est)

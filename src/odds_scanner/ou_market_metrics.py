@@ -5,10 +5,10 @@ from collections import Counter, defaultdict
 import random
 
 from .asian_settlement import settle_asian_total
-from .ou_market_rules import START, END, PRIMARY, RULES
+from .ou_market_rules import START, END, RULES
 
 STATES = ('FULL_WIN', 'HALF_WIN', 'PUSH', 'HALF_LOSS', 'FULL_LOSS')
-PARTS = ('design', 'validation', 'replay', 'forward')
+PARTS = ('design', 'validation', 'replay', 'forward', 'monitor')
 
 
 def period(day):
@@ -18,7 +18,7 @@ def period(day):
         return 'validation'
     if day < START:
         return 'replay'
-    return 'forward' if day <= END else 'closed'
+    return 'forward' if day <= END else 'monitor'
 
 
 def result(score, ou, side):
