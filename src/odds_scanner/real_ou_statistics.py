@@ -233,6 +233,7 @@ def aggregate_real_ou(outcomes):
             "under_half_loss": under_states["HALF_LOSS"],
             "under_full_loss": under_states["FULL_LOSS"],
             "over_roi_pct": round(100 * sum(r["ou_real_over_profit_units"] for r in rows) / n, 2),
+            "under_roi_pct": round(100 * sum(r["ou_real_under_profit_units"] for r in rows) / n, 2),
             "mainline_verified_n": sum(r.get("ou_real_mainline_verified") is True for r in rows),
             "sample_label": "TINY" if n < 20 else "EARLY" if n < 40 else
             "DEVELOPING" if n < 60 else "MODERATE" if n < 100 else "LARGE",
@@ -302,6 +303,7 @@ def aggregate_real_ou(outcomes):
             "under_half_loss": states_under["HALF_LOSS"],
             "under_full_loss": states_under["FULL_LOSS"],
             "over_roi_pct": round(100*sum(r["ou_real_over_profit_units"] for r in rows)/n, 2),
+            "under_roi_pct": round(100*sum(r["ou_real_under_profit_units"] for r in rows)/n, 2),
             "mainline_verified_n": sum(r.get("ou_real_mainline_verified") is True for r in rows),
         })
     joint_line_groups.sort(key=lambda r: (-r["n"], r["market_side"], r["ah_line"], r["ou_line"]))

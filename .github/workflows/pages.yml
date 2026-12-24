@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'apps/dashboard/**'
+      - 'src/odds_scanner/ou_market*.py'
+      - 'reports/pattern_registry.json'
       - 'ah-public-demo.html'
       - 'reports/scan_health_latest.json'
       - 'reports/scan_health_monitor.json'
@@ -80,6 +82,8 @@ jobs:
           PYTHONPATH=src python -m odds_scanner.oddspapi_history_audit > /dev/null
           PYTHONPATH=src python -m odds_scanner.dashboard_scope > /dev/null
           mkdir -p site/reports site/data/normalized site/discovery
+          PYTHONPATH=src python -m odds_scanner.ou_market_report
+          cp apps/dashboard/markets.js apps/dashboard/markets.css site/
           cp apps/dashboard/index.html site/index.html
           cp ah-public-demo.html site/ah-public-demo.html
           cp apps/dashboard/monitor.html site/monitor.html
@@ -159,6 +163,9 @@ jobs:
                   raise RuntimeError(
                       f"Stale Pages deployment: expected {expected_sha}, "
                       f"received {deployed.get('source_sha')}")
+              for asset in ('markets.js', 'markets.css', 'markets/index.json'):
+                  if read_live(asset) != (Path('site') / asset).read_bytes():
+                      raise RuntimeError('Stale published market dashboard: ' + asset)
               if Path('site/reports/research_v2_pattern_statistics.json').exists():
                   expected = json.loads(Path('site/reports/research_v2_pattern_statistics.json').read_text())
                   current = json.loads(read_live('reports/research_v2_pattern_statistics.json'))
