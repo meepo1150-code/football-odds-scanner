@@ -10,7 +10,8 @@ import pytest
 from odds_scanner.ou_market_capture import catalog_index, references
 from odds_scanner.ou_market_metrics import blocks, result, summarize, research
 from odds_scanner.ou_market_report import build, OUTCOMES, SNAPSHOTS, BASE
-from odds_scanner.ou_market_rules import decisions, PRIMARY, utc, valid, record_decisions
+from odds_scanner.ou_market_rules import decisions, PRIMARY, utc, valid
+from odds_scanner.ou_market_record import record, OUTPUT, STATUS, CATALOG_PATH, RAW_PATH, AUDIT
 from odds_scanner.real_ou_statistics import aggregate_real_ou, real_ou_outcome
 from test_v2_mainline_observer import _catalog, _fixture
 
@@ -79,18 +80,46 @@ def test_first_eligible_is_immutable_no_future_or_scores():
     assert len(list(decisions([a,dict(b,observed_at='2026-12-27T13:30:00Z')]))) == 1
 
 
+def setup_batch(root, data):
+    (root/BASE).mkdir(parents=True,exist_ok=True)
+    (root/STATUS).parent.mkdir(exist_ok=True)
+    (root/STATUS).write_text(json.dumps(dict(classification='PINNACLE_RESEARCH_V2',bookmaker='pinnacle',
+        football_day='2026-12-27',collection_started_at='2026-12-27T11:00:00Z',
+        generated_at='2026-12-27T11:02:00Z')))
+    (root/CATALOG_PATH).write_text(json.dumps(_catalog()))
+    (root/SNAPSHOTS).write_text(''.join(json.dumps(r)+'\n' for r in data))
+
+
 def test_daily_cap_and_no_retroactive_receipt(tmp_path):
     data = [row for i in range(7) for row in example(str(i))]
-    report = {}
-    record_decisions(tmp_path/'na',data,report)
-    assert report['ou_paper_recorded']==7
-    assert sum(bool(r.get('ou_paper',{}).get('side')) for r in data)==5
-    assert data[-1]['ou_paper']['reason']=='limit'
-    out=tmp_path/'prior'
-    out.write_text(''.join(json.dumps(i)+'\n' for i in data))
-    later = [dict(example()[1],observed_at='2026-12-27T13:00:00Z',fixture_id='0')]
-    record_decisions(out,later,report)
-    assert 'ou_paper' not in later[0]
+    setup_batch(tmp_path, data)
+    before=(tmp_path/SNAPSHOTS).read_bytes()
+    now=utc('2026-12-27T11:03:00Z')
+    assert record(tmp_path,now)==7
+    receipts=[json.loads(line)['ou_paper'] for line in (tmp_path/OUTPUT).read_text().splitlines()]
+    assert sum(bool(r.get('side')) for r in receipts)==5
+    assert receipts[-1]['reason']=='limit'
+    assert record(tmp_path,now)==0
+    assert record(tmp_path,utc('2026-12-27T14:05:00Z'))==0
+    assert (tmp_path/SNAPSHOTS).read_bytes()==before
+
+
+def test_rejected_primary_preserves_only_exact_available_markets(tmp_path):
+    setup_batch(tmp_path,[])
+    _,entry=example()
+    f=_fixture()
+    f.update(fixtureId=entry['fixture_id'],startTime=entry['kickoff'])
+    book=f['bookmakerOdds']['pinnacle']=f['bookmakerOdds'].pop('bet365')
+    del book['markets']['101']
+    book['secret']='not persisted'
+    (tmp_path/RAW_PATH).write_text(json.dumps(dict(provider='oddspapi',endpoint='/odds-by-tournaments',
+        payload=[f],observed_at=entry['observed_at'])))
+    (tmp_path/AUDIT).write_text(json.dumps(dict(entry,eligibility_status='NOT_MATCH')))
+    assert record(tmp_path,utc('2026-12-27T11:03:00Z'))==1
+    raw=(tmp_path/OUTPUT).read_text()
+    assert 'secret' not in raw
+    assert set(json.loads(raw)['market_refs'])=={'ou','ah'}
+    assert 'ou_paper' not in raw
 
 
 def test_forward_requires_matching_prematch_receipt_and_exact_ft(tmp_path):
@@ -106,7 +135,8 @@ def test_forward_requires_matching_prematch_receipt_and_exact_ft(tmp_path):
         (tmp_path/SNAPSHOTS).write_text(''.join(json.dumps(r)+'\n' for r in data))
         return build(tmp_path)
     assert rebuild()['ledger']==[]
-    record_decisions(tmp_path/'na',data,{})
+    setup_batch(tmp_path,data)
+    assert record(tmp_path,utc('2026-12-27T11:03:00Z'))==1
     index = rebuild()
     assert index['ledger'][0]['result']==('HALF_WIN',.545)
     assert index['ledger'][0]['locked']
@@ -118,7 +148,9 @@ def test_forward_requires_matching_prematch_receipt_and_exact_ft(tmp_path):
     conflict.write_text('')
     (tmp_path/OUTCOMES).write_text(json.dumps(dict(ft,home='other')))
     assert rebuild()['ledger'][0]['result'] is None
-    data[-1]['ou_paper']['price']=9
+    row=json.loads((tmp_path/OUTPUT).read_text())
+    row['ou_paper']['price']=9
+    (tmp_path/OUTPUT).write_text(json.dumps(row))
     assert not rebuild()['ledger']
 
 

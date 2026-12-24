@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 
 from .ou_market_capture import references, catalog_index
+from .ou_market_record import attach, key as record_key
 from .ou_market_metrics import research, summarize, result, period, PARTS
 from .ou_market_rules import (valid, decisions, receipt, identity, VERSION, RULES,
                               START, END, PRIMARY, utc, in_scope)
@@ -103,6 +104,11 @@ def ticket(r, rule, side, score):
 def build(root=Path('.'), target=None):
     target = target or root / 'site/markets'
     rows = [r for r in _rows(root/SNAPSHOTS) if valid(r)]
+    observed = attach(root)
+    for r in rows:
+        ref = observed.get(record_key(r), {})
+        r['market_refs'] = ref.get('market_refs')
+        r['ou_paper'] = ref.get('ou_paper')
     # Freeze the entry from the price stream alone, BEFORE scores or later diagnostics.
     entries = {r['fixture_id']: (r, sides, why, est) for r, sides, why, est in decisions(rows)}
     scores = scorebook(root)
@@ -172,7 +178,9 @@ def build(root=Path('.'), target=None):
                 or not r.get('football_day') or not in_scope(r)):
             continue
         rejected[r['football_day']].append(dict(**fixture_info(r), at=r.get('observed_at'),
-                    why=r.get('eligibility_reason'), extra=r.get('market_refs')))
+                    why=r.get('eligibility_reason'),
+                    extra=observed.get((r.get('fixture_id'),utc(r.get('observed_at')),
+                                        utc(r.get('kickoff'))),{}).get('market_refs')))
     for slot in _rows(root / BASE / 'research_v2_slot_ledger.jsonl'):
         if slot.get('football_day') and slot.get('provider','oddspapi') == 'oddspapi':
             slots[slot['football_day']].append({k:slot.get(k) for k in (

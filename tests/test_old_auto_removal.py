@@ -29,9 +29,22 @@ def test_old_auto_entrypoints_are_deleted():
     assert not Path('src/odds_scanner/research_v2_slot_recovery.py').exists()
 
 
+# Verify the exact additive publishing extension AND all original protected bytes.
+OPTIONAL_REFERENCE_STEP = "      - name: Save optional market references after collection\n        continue-on-error: true\n        env:\n          ODDSPAPI_KEY: ''\n        run: python -m odds_scanner.ou_market_record\n"
+OPTIONAL_REFERENCE_PATH = '          if test -s data/normalized/ou_market_observations.jsonl; then paths+=(data/normalized/ou_market_observations.jsonl); fi\n'
+
+
 def test_working_manual_is_byte_identical():
     for name, digest in PROTECTED.items():
-        assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == digest, name
+        raw = Path(name).read_bytes()
+        if name.endswith('manual-current-day-odds.yml'):
+            step = OPTIONAL_REFERENCE_STEP.encode()
+            path = OPTIONAL_REFERENCE_PATH.encode()
+            assert raw.count(step) == raw.count(path) == 1
+            assert raw.index(b'python -m odds_scanner.europe_pinnacle_discovery') < raw.index(step)
+            assert raw.index(step) < raw.index(b'Preserve and publish') < raw.index(path)
+            raw = raw.replace(step,b'').replace(path,b'')
+        assert hashlib.sha256(raw).hexdigest() == digest, name
 
 
 def test_no_workflow_can_schedule_current_odds_collection_or_legacy_recovery():

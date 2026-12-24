@@ -1,7 +1,6 @@
 """O/U research. Frozen historical model, no live results, execution or promotion."""
 from __future__ import annotations
 
-import json
 import math
 from collections import Counter, defaultdict
 from datetime import date
@@ -157,29 +156,3 @@ def receipt(r, sides, reason, estimates):
     price = r['ou']['over_price' if side == 'O' else 'under_price'] if side else None
     return dict(version=VERSION, at=r['observed_at'], line=r['ou']['line'],
                 side=side, price=price, reason=reason, estimates=estimates, signals=sides, research_only=True)
-
-
-def record_decisions(path, new, report):
-    """Write a contemporaneous immutable paper receipt into the existing snapshot.
-    Existing rows are read only. Missing receipts cannot become forward bets on rebuild.
-    """
-    days = {r['football_day'] for r in new if START <= r['football_day']}
-    if not days:
-        return
-    try:
-        old = []
-        if path.exists():
-            with path.open(encoding='utf8') as f:
-                for line in f:
-                    if line.strip():
-                        r = json.loads(line)
-                        if r.get('football_day') in days:
-                            old.append(r)
-        incoming = {id(r) for r in new}
-        picks = [(r, receipt(r, sides, why, est)) for r, sides, why, est in decisions(old+new)
-                 if id(r) in incoming and r['football_day'] in days]
-        for r, record in picks:
-            r['ou_paper'] = record
-        report['ou_paper_recorded'] = len(picks)
-    except (ValueError, OSError, TypeError, KeyError, AttributeError) as exc:
-        report['ou_paper_unavailable'] = type(exc).__name__
