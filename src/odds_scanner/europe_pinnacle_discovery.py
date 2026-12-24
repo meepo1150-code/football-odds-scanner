@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from .ou_market_capture import catalog_index, references
 from .research_population import in_scope, exclusion_reason, POLICY
 from .master_scan_scope import filter_scan_targets
 from . import master_schedule_plan as schedule
@@ -329,6 +330,7 @@ def run(root=Path('.')):
     report.update(generated_at=datetime.now(timezone.utc).isoformat(),actual_observed_at=observed_at.astimezone(BANGKOK).isoformat(),
         schedule_lag_minutes=lag,observation_timing='ON_TIME' if lag<=30 else 'LATE' if lag<=RECOVERY_WINDOW_MINUTES else 'OUTSIDE_WINDOW',
         collection_started_at=now.isoformat(),excluded_unrequested_scope_fixtures=0,invalid_payload_batches=0)
+    reference_catalog = catalog_index(catalog)
     strict=[];diag=[];audit=[];alln=0;excluded=0
     for payload,observed_at,requested_ids in payloads:
         batch_lag=round((observed_at-target).total_seconds()/60,2)
@@ -352,7 +354,20 @@ def run(root=Path('.')):
             if master_mode and snap and not all(snap.get(k) for k in ('canonical_competition_id','home_club_id','away_club_id')):
                 snap=None;reason='MASTER_CLUB_UNMAPPED'
             diag.append({'country':tm.get('country'),'league':tm.get('tournament_name'),'fixture_id':f.get('fixtureId'),'bookmaker_active':active,'ah_main_count':shape.get('ah_main_count',0),'ou_main_count':shape.get('ou_main_count',0),'strict_snapshot':snap is not None,'reason':reason});audit.append({'football_day':day,'fixture_id':f.get('fixtureId'),'tournament_id':f.get('tournamentId'),'country':tm.get('country'),'league':tm.get('tournament_name'),'home':f.get('participant1Name'),'away':f.get('participant2Name'),'kickoff':f.get('startTime'),'observed_at':observed_at.isoformat(),'scheduled_target_at':target.isoformat() if target else None,'schedule_lag_minutes':batch_lag,'observation_timing':timing,'bookmaker':BOOKMAKER,'eligibility_status':'MATCH' if snap else 'NOT_MATCH','eligibility_reason':reason,'research_population':True})
-            if snap and in_scope(snap):snap.update(football_day=day,research_only=True,scheduled_target_at=target.isoformat() if 0<=batch_lag<=RECOVERY_WINDOW_MINUTES else None,attempted_target_at=target.isoformat(),schedule_lag_minutes=batch_lag,observation_timing=timing);strict.append(snap)
+            extras = references(f, reference_catalog, observed_at)
+            if snap and in_scope(snap):
+                snap.update(football_day=day, research_only=True,
+                            scheduled_target_at=target.isoformat() if 0 <= batch_lag <= RECOVERY_WINDOW_MINUTES else None,
+                            attempted_target_at=target.isoformat(), schedule_lag_minutes=batch_lag,
+                            observation_timing=timing)
+                if extras:
+                    snap['market_refs'] = extras
+                strict.append(snap)
+            elif extras and not snap and in_scope(audit[-1]):
+                audit[-1]['market_refs'] = extras
+    if strict:
+        from .ou_market_rules import record_decisions
+        record_decisions(root / SNAPSHOT_PATH, strict, report)
     if fixed is not None:
         for snapshot in strict:
             snapshot.update(daily_cohort_policy=fixed['policy'], daily_cohort_setup_target_at=fixed['setup_target_at'])
