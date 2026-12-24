@@ -1,19 +1,19 @@
 {
   "schema_version": "2.9",
-  "generated_at": "2026-12-24T11:01:06.776265+00:00",
+  "generated_at": "2026-12-24T14:00:48.963939+00:00",
   "classification": "PINNACLE_RESEARCH_V2",
   "bookmaker": "pinnacle",
   "football_day": "2026-12-24",
   "football_day_timezone": "Asia/Bangkok",
   "football_day_window_start": "2026-12-24T05:00:00+00:00",
   "football_day_window_end": "2026-12-24T23:00:00+00:00",
-  "scheduled_target_at": "2026-12-24T18:01:01+07:00",
-  "actual_observed_at": "2026-12-24T18:01:06.776265+07:00",
-  "schedule_lag_minutes": 0.02,
+  "scheduled_target_at": "2026-12-24T21:00:43+07:00",
+  "actual_observed_at": "2026-12-24T21:00:48.962902+07:00",
+  "schedule_lag_minutes": 0.1,
   "recovery_window_minutes": 150,
   "observation_timing": "ON_TIME",
   "force_run": true,
-  "force_target_at": "2026-12-24T11:01:01Z",
+  "force_target_at": "2026-12-24T14:00:43Z",
   "research_only": true,
   "production_promotion_allowed": false,
   "core_quota_reserve": 3,
@@ -1385,11 +1385,16 @@
         "id1000072072814366"
       ],
       "next_kickoff": "2026-12-24T17:30:00+00:00",
-      "reason": "AWAITING_ODDS",
+      "reason": "NO_MARKET",
       "fixtures_captured_today": 0,
       "scheduled_fixtures_without_snapshot": 2,
       "uncaptured_remaining_prematch_fixtures": 2,
-      "last_market_request_at": null
+      "last_market_request_at": "2026-12-24T14:00:48.962902+00:00",
+      "odds_fixture_rows": 2,
+      "strict_snapshots": 0,
+      "market_reason_counts": {
+        "AMBIGUOUS_OR_MISSING_1X2": 2
+      }
     },
     {
       "canonical_competition_id": "SRB-0002",
@@ -1512,8 +1517,8 @@
   "max_planned_requests_with_retries": 19,
   "coverage_mode": "MANUAL_FULL_ELIGIBLE_SCOPE",
   "request_budget_policy": "MANUAL_PROVIDER_QUOTA_ONLY",
-  "research_requests_used_today": 20,
-  "research_requests_used_month": 1820,
+  "research_requests_used_today": 40,
+  "research_requests_used_month": 1840,
   "research_daily_limit": null,
   "research_monthly_limit": null,
   "research_run_limit": 20,
@@ -1533,24 +1538,58 @@
   "account_requests_attempted": 1,
   "account_endpoint_metered": false,
   "account_transient_failures": [],
-  "quota_remaining_before": 236,
+  "quota_remaining_before": 234,
   "account_safety_reserve": 10,
   "account_minimum_requests_through_month_end": 2,
   "account_month_capacity_shortfall": 0,
   "effective_quota_reserve": 0,
-  "budget_reservation_id": "139cc057849d4278b53ac6860cf93324",
+  "budget_reservation_id": "40ab6ecc827b4302af6a27e3cad10fb3",
   "research_requests_reserved_this_run": 20,
-  "request_completed_at": "2026-12-24T11:01:06.776265+00:00",
-  "schedule_response_id": "d170d909e7cf25d0732fef22bf7d46b8b32b698a6f890b8501c4bc42fdddf5a4",
-  "schedule_observed_at": "2026-12-24T11:01:05.882873+00:00",
+  "request_completed_at": "2026-12-24T14:00:48.962902+00:00",
+  "schedule_response_id": "8c854dcf47733ae7a179a19504edd1df38509423c47fe7298127cc40693af1b6",
+  "schedule_observed_at": "2026-12-24T14:00:47.989054+00:00",
   "schedule_requests_used": 1,
   "fixtures_captured_today": 0,
   "scheduled_fixtures_without_snapshot": 2,
   "market_requests_required_all_remaining_competitions": 1,
-  "status": "API_REQUEST_FAILED",
+  "collection_started_at": "2026-12-24T14:00:43.700359+00:00",
+  "excluded_unrequested_scope_fixtures": 0,
+  "invalid_payload_batches": 0,
+  "status": "NO_VERIFIED_PREMATCH_QUOTES",
   "requests_used": 2,
   "rate_limit_retries": 0,
-  "errors": [
-    "HTTPError: HTTP Error 404: Not Found"
-  ]
+  "api_fixtures_returned": 2,
+  "excluded_outside_football_day": 0,
+  "football_day_fixtures": 2,
+  "strict_snapshots_this_run": 0,
+  "persisted_snapshot_rows": 17614,
+  "persisted_audit_rows": 17536,
+  "fixtures_seen": 2,
+  "bookmaker_active_fixtures": 2,
+  "fixtures_with_exactly_one_main_ah": 2,
+  "fixtures_with_exactly_one_main_ou": 2,
+  "fixtures_with_both_exact_mainlines": 2,
+  "strict_snapshots": 0,
+  "rejection_counts": {
+    "AMBIGUOUS_OR_MISSING_1X2": 2
+  },
+  "league_coverage": [
+    {
+      "league": "Albania · Kategoria Superiore",
+      "fixtures": 2,
+      "bookmaker_active": 2,
+      "ah_main_exactly_one": 2,
+      "ou_main_exactly_one": 2,
+      "both_main_exactly_one": 2,
+      "strict_snapshots": 0,
+      "reason_counts": {
+        "AMBIGUOUS_OR_MISSING_1X2": 2
+      }
+    }
+  ],
+  "competition_reason_counts": {
+    "NO_MATCHES": 91,
+    "NO_MARKET": 1
+  },
+  "additional_market_requests_required": 0
 }

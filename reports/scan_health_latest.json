@@ -3,9 +3,9 @@
   "latest_scan": {
     "account_requests_attempted": 1,
     "account_transient_failures": [],
-    "actual_observed_at": "2026-12-24T18:01:06.776265+07:00",
-    "api_error_count": 1,
-    "budget_reservation_id": "139cc057849d4278b53ac6860cf93324",
+    "actual_observed_at": "2026-12-24T21:00:48.962902+07:00",
+    "api_error_count": 0,
+    "budget_reservation_id": "40ab6ecc827b4302af6a27e3cad10fb3",
     "competition_coverage": [
       {
         "canonical_competition_id": "BGR-0002",
@@ -1355,9 +1355,13 @@
         "canonical_competition_id": "ALB-0001",
         "country": "Albania",
         "fixtures_captured_today": 0,
-        "last_market_request_at": null,
+        "last_market_request_at": "2026-12-24T14:00:48.962902+00:00",
+        "market_reason_counts": {
+          "AMBIGUOUS_OR_MISSING_1X2": 2
+        },
         "next_kickoff": "2026-12-24T17:30:00+00:00",
-        "reason": "AWAITING_ODDS",
+        "odds_fixture_rows": 2,
+        "reason": "NO_MARKET",
         "remaining_prematch_fixture_ids": [
           "id1000072072814364",
           "id1000072072814366"
@@ -1369,6 +1373,7 @@
         ],
         "scheduled_fixtures": 2,
         "scheduled_fixtures_without_snapshot": 2,
+        "strict_snapshots": 0,
         "tournament_id": 720,
         "tournament_name": "Kategoria Superiore",
         "uncaptured_remaining_prematch_fixtures": 2
@@ -1494,16 +1499,14 @@
     "daily_cohort_query_complete": null,
     "data_source_health": null,
     "fixtures_found": 2,
-    "fixtures_returned_in_market_response": null,
-    "fixtures_unqueried": 2,
+    "fixtures_returned_in_market_response": 2,
+    "fixtures_unqueried": 0,
     "fixtures_with_valid_odds": 0,
     "fixtures_without_valid_odds": 2,
     "football_day": "2026-12-24",
     "future_utc_requests_reserved": 0,
-    "generated_at": "2026-12-24T11:01:06.776265+00:00",
+    "generated_at": "2026-12-24T14:00:48.963939+00:00",
     "issues": [
-      "API_OR_CONFIGURATION_FAILURE",
-      "QUOTA_OR_UNQUERIED_FIXTURES",
       "COLLECTION_NOT_CONFIRMED",
       "FIXTURES_WITHOUT_VALID_CORE_ODDS"
     ],
@@ -1512,24 +1515,24 @@
     "quota_skip_reason": null,
     "quota_utc_day": "2026-12-24",
     "record_type": "SCAN_ATTEMPT",
-    "report_id": "d36af762cdf94c2ff1169f88eba62d010dfc6b2589c188056458c3c7e75cef23",
+    "report_id": "c47de185e4898e8217deb9cfbb261dfa6be00e89efb3d42354c4c4e32575357e",
     "requests_used": 2,
-    "scan_status": "API_REQUEST_FAILED",
-    "schedule_response_id": "d170d909e7cf25d0732fef22bf7d46b8b32b698a6f890b8501c4bc42fdddf5a4",
-    "scheduled_target_at": "2026-12-24T18:01:01+07:00",
+    "scan_status": "NO_VERIFIED_PREMATCH_QUOTES",
+    "schedule_response_id": "8c854dcf47733ae7a179a19504edd1df38509423c47fe7298127cc40693af1b6",
+    "scheduled_target_at": "2026-12-24T21:00:43+07:00",
     "schema_version": "1.0",
-    "source_or_configuration_error_count": 1,
-    "status": "FAIL",
+    "source_or_configuration_error_count": 0,
+    "status": "WARNING",
     "workflow_run_attempt": "1",
-    "workflow_run_url": "https://github.com/meepo1150-code/football-odds-scanner/actions/runs/51570833203"
+    "workflow_run_url": "https://github.com/meepo1150-code/football-odds-scanner/actions/runs/51599970181"
   },
   "recent_reports": [
     {
       "account_requests_attempted": 1,
       "account_transient_failures": [],
-      "actual_observed_at": "2026-12-24T18:01:06.776265+07:00",
-      "api_error_count": 1,
-      "budget_reservation_id": "139cc057849d4278b53ac6860cf93324",
+      "actual_observed_at": "2026-12-24T21:00:48.962902+07:00",
+      "api_error_count": 0,
+      "budget_reservation_id": "40ab6ecc827b4302af6a27e3cad10fb3",
       "competition_coverage": [
         {
           "canonical_competition_id": "BGR-0002",
@@ -2879,9 +2882,13 @@
           "canonical_competition_id": "ALB-0001",
           "country": "Albania",
           "fixtures_captured_today": 0,
-          "last_market_request_at": null,
+          "last_market_request_at": "2026-12-24T14:00:48.962902+00:00",
+          "market_reason_counts": {
+            "AMBIGUOUS_OR_MISSING_1X2": 2
+          },
           "next_kickoff": "2026-12-24T17:30:00+00:00",
-          "reason": "AWAITING_ODDS",
+          "odds_fixture_rows": 2,
+          "reason": "NO_MARKET",
           "remaining_prematch_fixture_ids": [
             "id1000072072814364",
             "id1000072072814366"
@@ -2893,6 +2900,7 @@
           ],
           "scheduled_fixtures": 2,
           "scheduled_fixtures_without_snapshot": 2,
+          "strict_snapshots": 0,
           "tournament_id": 720,
           "tournament_name": "Kategoria Superiore",
           "uncaptured_remaining_prematch_fixtures": 2
@@ -3018,16 +3026,14 @@
       "daily_cohort_query_complete": null,
       "data_source_health": null,
       "fixtures_found": 2,
-      "fixtures_returned_in_market_response": null,
-      "fixtures_unqueried": 2,
+      "fixtures_returned_in_market_response": 2,
+      "fixtures_unqueried": 0,
       "fixtures_with_valid_odds": 0,
       "fixtures_without_valid_odds": 2,
       "football_day": "2026-12-24",
       "future_utc_requests_reserved": 0,
-      "generated_at": "2026-12-24T11:01:06.776265+00:00",
+      "generated_at": "2026-12-24T14:00:48.963939+00:00",
       "issues": [
-        "API_OR_CONFIGURATION_FAILURE",
-        "QUOTA_OR_UNQUERIED_FIXTURES",
         "COLLECTION_NOT_CONFIRMED",
         "FIXTURES_WITHOUT_VALID_CORE_ODDS"
       ],
@@ -3036,16 +3042,16 @@
       "quota_skip_reason": null,
       "quota_utc_day": "2026-12-24",
       "record_type": "SCAN_ATTEMPT",
-      "report_id": "d36af762cdf94c2ff1169f88eba62d010dfc6b2589c188056458c3c7e75cef23",
+      "report_id": "c47de185e4898e8217deb9cfbb261dfa6be00e89efb3d42354c4c4e32575357e",
       "requests_used": 2,
-      "scan_status": "API_REQUEST_FAILED",
-      "schedule_response_id": "d170d909e7cf25d0732fef22bf7d46b8b32b698a6f890b8501c4bc42fdddf5a4",
-      "scheduled_target_at": "2026-12-24T18:01:01+07:00",
+      "scan_status": "NO_VERIFIED_PREMATCH_QUOTES",
+      "schedule_response_id": "8c854dcf47733ae7a179a19504edd1df38509423c47fe7298127cc40693af1b6",
+      "scheduled_target_at": "2026-12-24T21:00:43+07:00",
       "schema_version": "1.0",
-      "source_or_configuration_error_count": 1,
-      "status": "FAIL",
+      "source_or_configuration_error_count": 0,
+      "status": "WARNING",
       "workflow_run_attempt": "1",
-      "workflow_run_url": "https://github.com/meepo1150-code/football-odds-scanner/actions/runs/51570833203"
+      "workflow_run_url": "https://github.com/meepo1150-code/football-odds-scanner/actions/runs/51599970181"
     },
     {
       "account_requests_attempted": 1,
