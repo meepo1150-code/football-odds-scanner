@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
-  "football_day": "2026-12-24",
-  "generated_at": "2026-12-24T15:48:10.625037+00:00",
+  "football_day": "2026-12-25",
+  "generated_at": "2026-12-25T15:29:18.272752+00:00",
   "workflow_success_is_not_data_source_health": true,
   "status": "DEGRADED_DATA_COVERAGE",
   "data_assertions_passed": true,
@@ -11,43 +11,43 @@
     "CURRENT_DAY_SLOT_COVERAGE_INCOMPLETE"
   ],
   "collection": {
-    "bangkok_now": "2026-12-24T22:48:10.625037+07:00",
+    "bangkok_now": "2026-12-25T22:29:18.272752+07:00",
     "canonical_slots": [
       {
-        "target_time": "2026-12-24T15:00:00+07:00",
-        "state": "MISSED",
-        "provider": null,
-        "observed_at": null,
-        "lag_minutes": null,
+        "target_time": "2026-12-25T15:00:00+07:00",
+        "state": "ZERO_FIXTURES",
+        "provider": "oddspapi",
+        "observed_at": "2026-12-25T15:00:44.111724+07:00",
+        "lag_minutes": 0.74,
         "valid_snapshot_count": 0,
         "canonical_fixture_count": 0,
-        "observation_timing": "MISSED",
+        "observation_timing": "ON_TIME",
         "recovered": false
       },
       {
-        "target_time": "2026-12-24T18:00:00+07:00",
+        "target_time": "2026-12-25T18:00:00+07:00",
         "state": "MISSED",
-        "provider": null,
-        "observed_at": null,
-        "lag_minutes": null,
+        "provider": "oddspapi",
+        "observed_at": "2026-12-25T18:00:40.198844+07:00",
+        "lag_minutes": 0.67,
         "valid_snapshot_count": 0,
         "canonical_fixture_count": 0,
-        "observation_timing": "MISSED",
+        "observation_timing": "ON_TIME",
         "recovered": false
       },
       {
-        "target_time": "2026-12-24T21:00:00+07:00",
+        "target_time": "2026-12-25T21:00:00+07:00",
         "state": "MISSING",
-        "provider": null,
-        "observed_at": null,
-        "lag_minutes": null,
+        "provider": "oddspapi",
+        "observed_at": "2026-12-25T21:00:45.132514+07:00",
+        "lag_minutes": 0.75,
         "valid_snapshot_count": 0,
         "canonical_fixture_count": 0,
-        "observation_timing": "MISSING",
+        "observation_timing": "ON_TIME",
         "recovered": false
       },
       {
-        "target_time": "2026-12-25T00:00:00+07:00",
+        "target_time": "2026-12-26T00:00:00+07:00",
         "state": "UPCOMING",
         "provider": null,
         "observed_at": null,
@@ -60,19 +60,18 @@
     ],
     "schedule_version": "BKK_28_SLOTS_V4",
     "schedule_effective_day": "2026-10-12",
-    "on_time_slots": 0,
+    "on_time_slots": 1,
     "late_slots": 0,
     "partial_scope_slots": 0,
-    "on_time_coverage_fraction": 0.0,
+    "on_time_coverage_fraction": 0.333,
     "expected_elapsed_slots": 3,
-    "observed_slots": 0,
-    "missing_elapsed_slots": 3,
-    "coverage_fraction": 0.0,
+    "observed_slots": 1,
+    "missing_elapsed_slots": 2,
+    "coverage_fraction": 0.333,
     "collection_state": "DEGRADED",
     "recovered_slots": [],
     "missed_slots": [
-      "2026-12-24T15:00:00+07:00",
-      "2026-12-24T18:00:00+07:00"
+      "2026-12-25T18:00:00+07:00"
     ]
   },
   "counts": {
@@ -91,9 +90,9 @@
     "current_day_canonical_fixtures": 0,
     "collapsed_provider_fixture_ids": 50,
     "expected_elapsed_slots": 3,
-    "observed_slots": 0,
-    "missing_elapsed_slots": 3,
-    "coverage_fraction": 0.0,
+    "observed_slots": 1,
+    "missing_elapsed_slots": 2,
+    "coverage_fraction": 0.333,
     "unresolved_matured_3h_fixtures": 166,
     "unresolved_future_or_recent_fixtures": 0,
     "retired_unresolved_ft_fixtures": 114,
@@ -105,7 +104,7 @@
       "capability": "RESEARCH_ONLY",
       "usable_recent_output": false,
       "fresh": false,
-      "report_age_hours": 1753.55,
+      "report_age_hours": 1777.24,
       "partial_rows_usable": false,
       "generated_at": "2026-10-12T14:15:08.613986+00:00",
       "errors": [],
@@ -116,7 +115,7 @@
       "capability": "FALLBACK",
       "usable_recent_output": false,
       "fresh": false,
-      "report_age_hours": 1724.44,
+      "report_age_hours": 1748.12,
       "partial_rows_usable": false,
       "generated_at": "2026-10-13T19:21:51.020194+00:00",
       "errors": [
@@ -142,7 +141,7 @@
       "external_account_action_required": true
     }
   },
-  "daily_sync_status": "LOCAL_FIXTURE_COVERAGE_SYNCED",
+  "daily_sync_status": "WAITING_EXTERNAL_DATA",
   "forward_candidates": [
     {
       "candidate_id": "FD_AH_4E30F9F2EC34",
